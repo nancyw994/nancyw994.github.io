@@ -38,3 +38,4 @@ Edit `index.html` to replace the bracketed placeholders with your introduction, 
 - **2026-11-27** — Changed the homepage avatar to the sailing photo from Downloads.
 - **2026-11-27** — Switched the homepage avatar back to `headshot.png`.
 - **2026-11-27** — Removed the wave and bird animations from the intro background.
+- **2026-11-27** — Added Nancy’s GitHub and LinkedIn profile URLs to the homepage links.
