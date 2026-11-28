@@ -17,7 +17,7 @@ function renderRecommendation(id) {
   const recommended = localStorage.getItem(storageKey('recommended', id)) === 'true';
   const count = recommended ? 1 : 0;
   recommendButton.setAttribute('aria-pressed', String(recommended));
-  recommendButton.textContent = recommended ? '👍 Good ✓' : '👍 Good';
+  recommendButton.setAttribute('aria-label', recommended ? 'Remove recommendation' : 'Recommend this book');
   recommendCount.textContent = String(count);
 }
 
