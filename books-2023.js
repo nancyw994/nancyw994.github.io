@@ -56,4 +56,18 @@ window.bookData = {
     coverSource: 'Dover Publications',
     coverSourceUrl: 'https://www.walmart.com/ip/The-Crowd-A-Study-of-the-Popular-Mind-Paperback-9780486419565/1264492',
   },
+  'we-have-no-idea': {
+    title: 'We Have No Idea: A Guide to the Unknown Universe',
+    author: 'Jorge Cham and Daniel Whiteson',
+    cover: 'assets/books/we-have-no-idea.jpg',
+    coverSource: 'Riverhead Books',
+    coverSourceUrl: 'https://microcosmpublishing.com/catalog/books/8285',
+  },
+  kanjian: {
+    title: '看见',
+    author: '柴静',
+    cover: 'assets/books/kanjian.jpg',
+    coverSource: '广西师范大学出版社',
+    coverSourceUrl: 'https://opac.fzu.edu.cn/bookInfo_01h0439857.html',
+  },
 };
