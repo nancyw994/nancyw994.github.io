@@ -42,7 +42,7 @@ window.bookData = {
     coverSourceUrl: 'https://www.simonandschuster.com/books/Steve-Jobs/Walter-Isaacson/9781982176860',
   },
   'starting-from-limit': {
-    title: 'Starting from the Limit: Feminist Correspondence',
+    title: '始于极限',
     author: 'Chizuko Ueno and Suzumi Suzuki · translated by Cao Yibing',
     cover: 'assets/books/starting-from-limit.jpg',
     coverSource: 'New Star Press · Simplified Chinese edition',
