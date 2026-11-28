@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#faf7ef" />
+  <meta name="description" content="Nancy Wu's 2024 reading list." />
+  <title>Bookshelf · 2024 — Nancy Wu</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="profile.css" />
+  <link rel="stylesheet" href="books-2026.css" />
+  <link rel="stylesheet" href="books-2025.css" />
+</head>
+<body data-book-year="2024">
+  <header class="site-header">
+    <nav aria-label="Main navigation"><a href="index.html#work">Works</a><a href="index.html#projects">Projects</a><a href="index.html#shelf">Bookshelf</a><a href="index.html#hobby">Hobby</a></nav>
+    <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch color theme">Dark</button>
+  </header>
+  <main class="reading-page">
+    <a class="back-link" href="index.html#shelf">← Bookshelf</a>
+    <div class="reading-heading"><div><p class="eyebrow">READING LIST</p><h1>2024</h1></div><p>Click a cover for author, notes, and reading status.</p></div>
+    <div class="book-grid">
+      <article class="book-card"><button class="book-cover real-cover-button" type="button" data-book="short-history"><img src="assets/books/short-history-decay.jpg" alt="A Short History of Decay by E. M. Cioran cover" /><span class="cover-action">VIEW DETAILS</span></button><p class="card-title">A Short History of Decay</p></article>
+      <article class="book-card"><button class="book-cover real-cover-button" type="button" data-book="woman-plan"><img src="assets/books/woman-makes-plan-hq.jpg" alt="A Woman Makes a Plan by Maye Musk cover" /><span class="cover-action">VIEW DETAILS</span></button><p class="card-title">A Woman Makes a Plan</p></article>
+      <article class="book-card"><button class="book-cover real-cover-button" type="button" data-book="harold-fry"><img src="assets/books/harold-fry.jpg" alt="The Unlikely Pilgrimage of Harold Fry by Rachel Joyce cover" /><span class="cover-action">VIEW DETAILS</span></button><p class="card-title">The Unlikely Pilgrimage of Harold Fry</p></article>
+      <article class="book-card"><button class="book-cover real-cover-button" type="button" data-book="decisive-moments"><img src="assets/books/decisive-moments-hq.jpg" alt="Decisive Moments in History by Stefan Zweig cover" /><span class="cover-action">VIEW DETAILS</span></button><p class="card-title">Decisive Moments in History</p></article>
+    </div>
+  </main>
+  <dialog class="book-dialog" id="book-dialog" aria-labelledby="detail-title">
+    <button class="dialog-close" type="button" aria-label="Close book details">×</button>
+    <div class="detail-cover" id="detail-cover" aria-hidden="true"></div>
+    <div class="detail-content">
+      <p class="eyebrow">2024 BOOK</p><h2 id="detail-title"></h2><p class="detail-author" id="detail-author"></p>
+      <a class="edition-source" id="edition-source" target="_blank" rel="noreferrer" hidden></a>
+      <label class="field-label" for="reading-status">Reading status</label>
+      <select id="reading-status"><option value="">Not set</option><option value="Want to read">Want to read</option><option value="Reading">Reading</option><option value="Finished">Finished</option><option value="Paused">Paused</option></select>
+      <label class="field-label" for="reading-note">Reading note</label><textarea id="reading-note" rows="4" placeholder="Add a note as you read…"></textarea>
+      <div class="detail-footer"><span class="recommend-count" id="recommend-count">No recommendations saved in this browser yet</span><button class="recommend-button" id="recommend-button" type="button" aria-pressed="false">♡ Recommend</button></div>
+    </div>
+  </dialog>
+  <script src="books-2024.js"></script><script src="book-details.js"></script>
+</body>
+</html>

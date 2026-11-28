@@ -6,6 +6,7 @@
 .reading-heading h1{font:500 48px/1.08 Georgia,"Times New Roman",serif;letter-spacing:-.045em;color:#365d76;margin:0}
 .reading-heading>p{font-size:14px;color:#747c75;margin:0 0 4px}
 .book-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 20px}
+.book-cover.real-cover-button{height:282px;width:100%;}
 .book-card{min-width:0}
 .book-cover{height:282px;width:100%;padding:18px;position:relative;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;text-align:left;border:0;cursor:pointer;box-shadow:2px 5px 12px #151a1526;transition:transform .18s,box-shadow .18s}
 .book-cover:before{content:"";position:absolute;inset:0 auto 0 12px;width:1px;background:#ffffff60}

@@ -42,7 +42,7 @@ document.querySelectorAll('[data-book]').forEach((coverButton) => {
 
     if (book.cover) {
       const coverImage = document.createElement('img');
-      coverImage.className = 'detail-real-cover';
+      coverImage.className = `detail-real-cover ${book.coverFit || ''}`;
       coverImage.src = book.cover;
       coverImage.alt = `${book.title} cover`;
       detailsCover.append(coverImage);

@@ -6,6 +6,9 @@
 .edition-source{display:inline-block;font-size:11px;color:#486c84;text-decoration:none;margin:-16px 0 8px}
 .edition-source:hover{text-decoration:underline}
 .detail-real-cover{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:14px}
+.detail-real-cover.cover-wide{object-fit:cover;padding:0}
+.cover-wide{object-fit:cover!important;padding:0!important}
+.card-subtitle{display:block;font-size:11px;color:#747c75;margin-top:3px}
 body.dark .real-cover-button{background:#303832}
 body.dark .cover-action{background:#202522e8;color:#d8e0d8}
 body.dark .edition-source{color:#a6c8df}
