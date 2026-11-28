@@ -35,4 +35,25 @@ window.bookData = {
     coverSource: 'Farrar, Straus and Giroux · Macmillan',
     coverSourceUrl: 'https://us.macmillan.com/books/9781429952682/justice/',
   },
+  'fazhi-details': {
+    title: '法治的细节',
+    author: '罗翔',
+    cover: 'assets/books/fazhi-details.jpg',
+    coverSource: '云南人民出版社',
+    coverSourceUrl: 'https://book.douban.com/subject/35635639/',
+  },
+  'defending-jacob': {
+    title: 'Defending Jacob',
+    author: 'William Landay',
+    cover: 'assets/books/defending-jacob.jpg',
+    coverSource: 'Delacorte Press · Random House',
+    coverSourceUrl: 'https://www.williamlanday.com/books/defending-jacob/',
+  },
+  'just-mercy': {
+    title: 'Just Mercy: A Story of Justice and Redemption',
+    author: 'Bryan Stevenson',
+    cover: 'assets/books/just-mercy.jpg',
+    coverSource: 'One World · Penguin Random House',
+    coverSourceUrl: 'https://penguinrandomhousehighereducation.com/book/?isbn=9780812994520',
+  },
 };

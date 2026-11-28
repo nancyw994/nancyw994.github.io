@@ -21,3 +21,4 @@ Edit `index.html` to replace the bracketed placeholders with your introduction, 
 - **2026-11-27** — Added 始于极限 and A Matter of Death and Life to the 2025 list.
 - **2026-11-27** — Added Tears and Saints (2024), The Wisdom of Life and The Myth of Sisyphus (2025), and Justice: What's the Right Thing to Do? (2026), with edition cover images.
 - **2026-11-27** — Added 天才在左，疯子在右 to the 2024 reading list with a publisher edition cover.
+- **2026-11-27** — Added 法治的细节, Defending Jacob, and Just Mercy to the 2026 reading list with edition cover images.
