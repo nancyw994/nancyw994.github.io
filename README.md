@@ -29,3 +29,4 @@ Edit `index.html` to replace the bracketed placeholders with your introduction, 
 - **2026-11-27** — Added Only the Paranoid Survive to 2026 and High Output Management to 2025.
 - **2026-11-27** — Added How an Economy Grows and Why It Crashes to the 2024 list.
 - **2026-11-27** — Added a swipeable, focused bookshelf carousel, separated Hobby illustrations into individual cards, and removed small preview labels.
+- **2026-11-27** — Replaced the homepage social-row Email link with a downloadable CV.
