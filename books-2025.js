@@ -1,0 +1,23 @@
+window.bookData = {
+  'no-longer-human': {
+    title: 'No Longer Human',
+    author: 'Osamu Dazai · translated by Donald Keene',
+    cover: 'assets/books/no-longer-human.jpg',
+    coverSource: 'New Directions Publishing',
+    coverSourceUrl: 'https://www.ndbooks.com/book/no-longer-human-1/',
+  },
+  courage: {
+    title: 'The Courage to Be Disliked',
+    author: 'Ichiro Kishimi and Fumitake Koga',
+    cover: 'assets/books/the-courage-to-be-disliked.jpg',
+    coverSource: 'Simon & Schuster',
+    coverSourceUrl: 'https://www.simonandschuster.com/books/The-Courage-to-Be-Disliked/Ichiro-Kishimi/9781668065969',
+  },
+  heights: {
+    title: 'On the Heights of Despair',
+    author: 'E. M. Cioran · translated by Ilinca Zarifopol-Johnston',
+    cover: 'assets/books/on-the-heights-of-despair.jpg',
+    coverSource: 'University of Chicago Press',
+    coverSourceUrl: 'https://press.uchicago.edu/ucp/books/book/chicago/O/bo3620043.html',
+  },
+};

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#faf7ef" />
+  <meta name="description" content="Nancy Wu's 2025 reading list." />
+  <title>Bookshelf · 2025 — Nancy Wu</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="profile.css" />
+  <link rel="stylesheet" href="books-2026.css" />
+  <link rel="stylesheet" href="books-2025.css" />
+</head>
+<body data-book-year="2025">
+  <header class="site-header">
+    <nav aria-label="Main navigation"><a href="index.html#work">Works</a><a href="index.html#projects">Projects</a><a href="index.html#shelf">Bookshelf</a><a href="index.html#hobby">Hobby</a></nav>
+    <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch color theme">Dark</button>
+  </header>
+  <main class="reading-page">
+    <a class="back-link" href="index.html#shelf">← Bookshelf</a>
+    <div class="reading-heading"><div><p class="eyebrow">READING LIST</p><h1>2025</h1></div><p>Click a cover for author, notes, and reading status.</p></div>
+    <div class="book-grid book-grid-2025">
+      <article class="book-card"><button class="book-cover real-cover-button" type="button" data-book="no-longer-human"><img src="assets/books/no-longer-human.jpg" alt="No Longer Human by Osamu Dazai, New Directions cover" /><span class="cover-action">VIEW DETAILS</span></button><p class="card-title">No Longer Human</p></article>
+      <article class="book-card"><button class="book-cover real-cover-button" type="button" data-book="courage"><img src="assets/books/the-courage-to-be-disliked.jpg" alt="The Courage to Be Disliked by Ichiro Kishimi and Fumitake Koga cover" /><span class="cover-action">VIEW DETAILS</span></button><p class="card-title">The Courage to Be Disliked</p></article>
+      <article class="book-card"><button class="book-cover real-cover-button" type="button" data-book="heights"><img src="assets/books/on-the-heights-of-despair.jpg" alt="On the Heights of Despair by E. M. Cioran cover" /><span class="cover-action">VIEW DETAILS</span></button><p class="card-title">On the Heights of Despair</p></article>
+    </div>
+  </main>
+  <dialog class="book-dialog" id="book-dialog" aria-labelledby="detail-title">
+    <button class="dialog-close" type="button" aria-label="Close book details">×</button>
+    <div class="detail-cover" id="detail-cover" aria-hidden="true"></div>
+    <div class="detail-content">
+      <p class="eyebrow">2025 BOOK</p>
+      <h2 id="detail-title"></h2>
+      <p class="detail-author" id="detail-author"></p>
+      <a class="edition-source" id="edition-source" target="_blank" rel="noreferrer" hidden></a>
+      <label class="field-label" for="reading-status">Reading status</label>
+      <select id="reading-status"><option value="">Not set</option><option value="Want to read">Want to read</option><option value="Reading">Reading</option><option value="Finished">Finished</option><option value="Paused">Paused</option></select>
+      <label class="field-label" for="reading-note">Reading note</label>
+      <textarea id="reading-note" rows="4" placeholder="Add a note as you read…"></textarea>
+      <div class="detail-footer"><span class="recommend-count" id="recommend-count">No recommendations saved in this browser yet</span><button class="recommend-button" id="recommend-button" type="button" aria-pressed="false">♡ Recommend</button></div>
+    </div>
+  </dialog>
+  <script src="books-2025.js"></script>
+  <script src="book-details.js"></script>
+</body>
+</html>

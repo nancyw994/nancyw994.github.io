@@ -10,7 +10,7 @@
   <link rel="stylesheet" href="profile.css" />
   <link rel="stylesheet" href="books-2026.css" />
 </head>
-<body>
+<body data-book-year="2026">
   <header class="site-header">
     <nav aria-label="Main navigation"><a href="index.html#work">Works</a><a href="index.html#projects">Projects</a><a href="index.html#shelf">Bookshelf</a><a href="index.html#hobby">Hobby</a></nav>
     <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch color theme">Dark</button>
@@ -33,6 +33,7 @@
       <p class="eyebrow">2026 BOOK</p>
       <h2 id="detail-title"></h2>
       <p class="detail-author" id="detail-author"></p>
+      <a class="edition-source" id="edition-source" target="_blank" rel="noreferrer" hidden></a>
       <label class="field-label" for="reading-status">Reading status</label>
       <select id="reading-status">
         <option value="">Not set</option><option value="Want to read">Want to read</option><option value="Reading">Reading</option><option value="Finished">Finished</option><option value="Paused">Paused</option>
@@ -43,5 +44,6 @@
     </div>
   </dialog>
   <script src="books-2026.js"></script>
+  <script src="book-details.js"></script>
 </body>
 </html>

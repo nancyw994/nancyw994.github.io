@@ -44,6 +44,11 @@ body{background:#faf7ef}
 .mini-book-a{background:#d88a73;color:#4c3028;transform:rotate(-8deg) translateY(5px)}
 .mini-book-b{height:108px;background:#91a99a;color:#33493b;transform:rotate(2deg) translateY(-2px)}
 .mini-book-c{background:#b0c3d0;color:#33434b;transform:rotate(8deg) translateY(5px)}
+.mini-book-image{z-index:1;width:54px;height:93px;object-fit:cover;box-shadow:2px 4px 5px #20251d35;transition:transform .2s}
+.mini-book-image:nth-child(2){height:108px;transform:translateY(-2px)}
+.mini-book-image:first-child{transform:rotate(-8deg) translateY(5px)}
+.mini-book-image:nth-child(3){transform:rotate(8deg) translateY(5px)}
+.year-photo:hover .mini-book-image{transform:translateY(-5px) rotate(-2deg)}
 .year-2025 .mini-book-a{background:#e1c783}.year-2025 .mini-book-b{background:#a0b7c9}.year-2025 .mini-book-c{background:#bd8d7b}
 .year-2024 .mini-book-a{background:#a2b494}.year-2024 .mini-book-b{background:#d99877}.year-2024 .mini-book-c{background:#d6c596}
 .photo-hint{position:absolute;right:9px;bottom:8px;z-index:2;font-size:9px;letter-spacing:.05em;color:#49534a}
