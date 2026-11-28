@@ -1,6 +1,6 @@
 window.bookData = {
   binance: {
-    title: 'Binance Life',
+    title: 'Freedom of Money',
     author: 'Changpeng Zhao (CZ)',
     cover: 'assets/books/freedom-of-money.jpg',
     coverFit: 'cover-wide',

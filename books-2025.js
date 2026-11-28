@@ -20,4 +20,11 @@ window.bookData = {
     coverSource: 'University of Chicago Press',
     coverSourceUrl: 'https://press.uchicago.edu/ucp/books/book/chicago/O/bo3620043.html',
   },
+  siddhartha: {
+    title: 'Siddhartha',
+    author: 'Hermann Hesse · translated by Hilda Rosner',
+    cover: 'assets/books/siddhartha.jpg',
+    coverSource: 'Penguin Random House',
+    coverSourceUrl: 'https://www.penguinrandomhouse.com/books/598606/siddhartha-by-herman-hesse/',
+  },
 };

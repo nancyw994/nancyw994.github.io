@@ -27,4 +27,11 @@ window.bookData = {
     coverSource: 'Google Books · Ariadne Press edition',
     coverSourceUrl: 'https://books.google.com/books/about/Decisive_Moments_in_History.html?id=SGDwzwEACAAJ',
   },
+  'never-let-me-go': {
+    title: 'Never Let Me Go',
+    author: 'Kazuo Ishiguro',
+    cover: 'assets/books/never-let-me-go.jpg',
+    coverSource: 'Penguin Random House',
+    coverSourceUrl: 'https://www.penguinrandomhouse.com/books/85609/never-let-me-go-by-kazuo-ishiguro-with-a-new-introduction/9781400078776/',
+  },
 };

@@ -1,0 +1,45 @@
+window.bookData = {
+  'zero-to-one': {
+    title: 'Zero to One',
+    author: 'Peter Thiel with Blake Masters',
+    cover: 'assets/books/zero-to-one.jpg',
+    coverSource: 'Penguin Books',
+    coverSourceUrl: 'https://www.penguin.co.uk/books/419711/zero-to-one-by-masters-peter-thiel-with-blake/9780753555200',
+  },
+  'elon-musk': {
+    title: 'Elon Musk',
+    author: 'Walter Isaacson',
+    cover: 'assets/books/elon-musk.jpg',
+    coverSource: 'Simon & Schuster',
+    coverSourceUrl: 'https://www.simonandschuster.com/books/Elon-Musk/Walter-Isaacson/9781982181284/',
+  },
+  'being-mortal': {
+    title: 'Being Mortal: Medicine and What Matters in the End',
+    author: 'Atul Gawande',
+    cover: 'assets/books/being-mortal.jpg',
+    coverSource: 'Macmillan · Metropolitan Books',
+    coverSourceUrl: 'https://us.macmillan.com/books/9781627790550/beingmortal/',
+  },
+  'dare-to-explore': {
+    title: '不如去闯',
+    author: '李柘远',
+    cover: 'assets/books/dare-to-explore.jpg',
+    coverFit: 'cover-photo',
+    coverSource: '天津人民出版社版封面照片 · 新浪新闻',
+    coverSourceUrl: 'https://k.sina.cn/article_1565369860_5d4da604019016ptt.html',
+  },
+  'slow-beautiful': {
+    title: '这么慢，那么美：慢一点，才能发现幸福的全部细节',
+    author: '罗敷',
+    cover: 'assets/books/slow-beautiful.jpg',
+    coverSource: '中国友谊出版公司版 · 图书馆目录',
+    coverSourceUrl: 'https://opac.cdclib.cn/opac/search?f_curlibcode=CD112_HAFG&f_curlibcode=CD112_LDFG&f_curlibcode=CD122_XJFG&f_curlibcode=CD190&f_curlibcode=CD190_GX&f_curlocal=CD114_L&isFacet=true&logical0=AND&rows=10&searchType=browse&searchWay0=marc&sortOrder=desc&sortWay=score&view=standard',
+  },
+  'three-body-problem': {
+    title: 'The Three-Body Problem',
+    author: 'Cixin Liu · translated by Ken Liu',
+    cover: 'assets/books/three-body-problem.jpg',
+    coverSource: 'Macmillan · Tor Books',
+    coverSourceUrl: 'https://us.macmillan.com/books/9780765382030/thethreebodyproblem/',
+  },
+};
