@@ -33,3 +33,4 @@ Edit `index.html` to replace the bracketed placeholders with your introduction, 
 - **2026-11-27** — Refined the header wordmark, added a portrait space, and applied a softly blurred background image to the introduction only.
 - **2026-11-27** — Refined the intro identity layout and added a bottom scroll cue linking to Works.
 - **2026-11-27** — Changed the intro heading to “Hello, I’m Nancy” and moved the portrait space below it.
+- **2026-11-27** — Added Nancy’s portrait as a square-cropped homepage avatar.
