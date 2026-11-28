@@ -27,4 +27,11 @@ window.bookData = {
     coverSource: 'Penguin Random House',
     coverSourceUrl: 'https://www.penguinrandomhouse.com/books/598606/siddhartha-by-herman-hesse/',
   },
+  'devotion-suspect-x': {
+    title: 'The Devotion of Suspect X',
+    author: 'Keigo Higashino · translated by Alexander O. Smith and Elye J. Alexander',
+    cover: 'assets/books/devotion-suspect-x.jpg',
+    coverSource: 'Macmillan · Minotaur Books',
+    coverSourceUrl: 'https://us.macmillan.com/books/9781429992312/thedevotionofsuspectx/',
+  },
 };

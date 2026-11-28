@@ -16,4 +16,4 @@ Edit `index.html` to replace the bracketed placeholders with your introduction, 
 - **2026-11-27** — Added a dedicated 2026 book page with cover cards and interactive book details.
 - **2026-11-27** — Added a 2025 reading list with publisher cover images and the same interactive book details.
 - **2026-11-27** — Added separate 2023 and 2024 lists, added Siddhartha to 2025, and replaced mock covers with edition cover images.
-- **2026-11-27** — Added The Three-Body Problem to the 2023 list, Never Let Me Go to 2024, and updated the 2026 title to Freedom of Money.
+- **2026-11-27** — Added The Three-Body Problem to the 2023 list, Never Let Me Go to 2024, and The Devotion of Suspect X to 2025; updated the 2026 title to Freedom of Money.
