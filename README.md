@@ -6,7 +6,7 @@ A simple, responsive static website. Open `index.html` directly or serve this fo
 
 Edit `index.html` to replace the bracketed placeholders with your introduction, works, projects, and interests. Replace the sample project and social links with your own URLs. The 2023 through 2026 bookshelf cards open separate pages. Edit each `books-<year>.html` and matching `books-<year>.js` file to update that year's cards and author details.
 
-`styles.css` contains the section styles, while `profile.css` contains the two-column introduction layout and year book cards. The `books-<year>.css` files style each book-list page. `book-details.js` powers the book detail dialog, reading status, notes, recommendation count, and theme toggle. Notes, status, and likes are saved only in the visitor's browser, so likes are not shared between visitors. The year lists use real edition cover images stored in `assets/books/`, with source links in each book's detail view. No build step or dependencies are required.
+`styles.css` contains the section styles, while `profile.css` contains the two-column introduction layout and year book cards. The `books-<year>.css` files style each book-list page. Each `books-<year>.js` file stores the books, one-sentence reading notes, and read-only statuses; edit those files to update them. Visitors can open book details but there are no outbound book links or public status and note editors. Recommendations are saved in each visitor's browser and are not shared. The year lists use book cover images stored in `assets/books/`. No build step or dependencies are required.
 
 ## Log
 
@@ -30,6 +30,7 @@ Edit `index.html` to replace the bracketed placeholders with your introduction, 
 - **2026-11-27** — Added How an Economy Grows and Why It Crashes to the 2024 list.
 - **2026-11-27** — Added a swipeable, focused bookshelf carousel, separated Hobby illustrations into individual cards, and removed small preview labels.
 - **2026-11-28** — Removed the CV link and publicly hosted PDF.
+- **2026-11-28** — Removed external book links, added one-sentence notes for every title, and made reading statuses read-only on the site.
 - **2026-11-27** — Refined the header wordmark, added a portrait space, and applied a softly blurred background image to the introduction only.
 - **2026-11-27** — Refined the intro identity layout and added a bottom scroll cue linking to Works.
 - **2026-11-27** — Changed the intro heading to “Hello, I’m Nancy” and moved the portrait space below it.

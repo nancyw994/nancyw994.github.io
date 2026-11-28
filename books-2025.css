@@ -4,15 +4,12 @@
 .real-cover-button{padding:0;background:#ebe8df;overflow:hidden}
 .real-cover-button img{width:100%;height:100%;display:block;object-fit:contain;padding:10px}
 .real-cover-button img.cover-photo{object-fit:cover;padding:0}
-.edition-source{display:inline-block;font-size:11px;color:#486c84;text-decoration:none;margin:-16px 0 8px}
-.edition-source:hover{text-decoration:underline}
 .detail-real-cover{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:14px}
 .detail-real-cover.cover-wide{object-fit:cover;padding:0}
 .detail-real-cover.cover-photo{object-fit:cover;padding:0}
 .cover-wide{object-fit:cover!important;padding:0!important}
 .card-subtitle{display:block;font-size:11px;color:#747c75;margin-top:3px}
 body.dark .real-cover-button{background:#303832}
-body.dark .edition-source{color:#a6c8df}
 @media(max-width:760px){.book-grid-2025{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.book-grid-2024{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.book-grid-2026{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -29,12 +26,9 @@ body.dark .edition-source{color:#a6c8df}
 .detail-content .eyebrow{font-size:10px;letter-spacing:.14em;color:#7c8279;margin-bottom:13px}
 .detail-content h2{font:500 clamp(27px,3vw,36px)/1.12 Georgia,"Times New Roman",serif;letter-spacing:-.04em;margin:0 0 10px;color:#26332b}
 .detail-author{font-size:15px;line-height:1.55;color:#727a72;margin:0 0 14px}
-.edition-source{font-size:12px;line-height:1.4;color:#496e87;text-decoration:none;margin:0 0 28px;padding-bottom:18px;border-bottom:1px solid #e8e8e0}
-.edition-source:hover{text-decoration:underline}
 .field-label{font-size:12px;letter-spacing:.02em;color:#515b52;margin:17px 0 7px}
-#reading-status,#reading-note{font:14px/1.5 Arial,Helvetica,sans-serif;color:#29332c;background:#fbfaf6;border:1px solid #dedfd7;border-radius:6px;padding:12px 13px;transition:border-color .15s,box-shadow .15s}
-#reading-status:focus,#reading-note:focus{outline:none;border-color:#8a9e8c;box-shadow:0 0 0 3px #91a58c24}
-#reading-note{min-height:112px;resize:vertical}
+.detail-status{display:inline-block;margin:0;padding:5px 10px;border-radius:99px;background:#eef1eb;color:#4e6652;font-size:13px}
+.detail-note{margin:0;padding:12px 14px;border-left:2px solid #b6c7b2;border-radius:0 5px 5px 0;background:#f7f6f0;color:#505951;font:15px/1.65 Georgia,"Times New Roman",serif}
 .detail-footer{padding-top:20px;margin-top:18px;border-top:1px solid #e8e8e0;gap:14px}
 .recommend-count{font-size:13px;color:#777f77}
 .recommend-count strong{font-size:17px;color:#29372d}
@@ -49,9 +43,9 @@ body.dark .book-dialog{background:#262e29;color:#e6e9e4}
 body.dark .detail-cover{background:linear-gradient(145deg,#343a32,#242a26)}
 body.dark .detail-content h2,body.dark .recommend-count strong{color:#e6e9e4}
 body.dark .detail-content .eyebrow,body.dark .field-label,body.dark .detail-author,body.dark .recommend-count{color:#b4bcb4}
-body.dark .edition-source{border-color:#424a44}
-body.dark #reading-status,body.dark #reading-note{background:#202522;border-color:#535d55;color:#e6e9e4}
+body.dark .detail-status{background:#343e35;color:#c2d7c0}
+body.dark .detail-note{background:#202522;border-color:#627c62;color:#e6e9e4}
 body.dark .recommend-button,body.dark .dialog-close{background:#303832;border-color:#535d55;color:#e6e9e4}
 body.dark .recommend-button[aria-pressed="true"]{background:#3c5140}
-@media(max-width:700px){.book-dialog{max-height:90vh}.book-dialog[open]{display:block;overflow:auto}.detail-cover{height:270px;min-height:0;padding:25px}.detail-real-cover{max-height:230px}.detail-real-cover.cover-wide,.detail-real-cover.cover-photo{width:100%;height:100%;object-fit:contain}.detail-content{padding:28px 25px 24px;overflow:visible}.detail-content h2{font-size:29px}.edition-source{margin-bottom:18px;padding-bottom:14px}.dialog-close{position:sticky;float:right;margin:10px 10px -46px 0;top:10px;right:10px;z-index:3}}
+@media(max-width:700px){.book-dialog{max-height:90vh}.book-dialog[open]{display:block;overflow:auto}.detail-cover{height:270px;min-height:0;padding:25px}.detail-real-cover{max-height:230px}.detail-real-cover.cover-wide,.detail-real-cover.cover-photo{width:100%;height:100%;object-fit:contain}.detail-content{padding:28px 25px 24px;overflow:visible}.detail-content h2{font-size:29px}.dialog-close{position:sticky;float:right;margin:10px 10px -46px 0;top:10px;right:10px;z-index:3}}
 @media(max-width:420px){.book-dialog{width:calc(100% - 22px);border-radius:10px}.detail-cover{height:235px}.detail-content{padding:24px 19px 20px}.detail-content h2{font-size:26px}.detail-footer{align-items:flex-start;flex-direction:column}.recommend-button{align-self:flex-end}}

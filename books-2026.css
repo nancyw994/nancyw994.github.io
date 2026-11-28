@@ -34,8 +34,8 @@
 .detail-content h2{font-size:26px;line-height:1.2;letter-spacing:-.03em;margin:0 0 6px}
 .detail-author{font-size:14px;color:#747c75;margin:0 0 24px}
 .field-label{display:block;font-size:12px;font-weight:600;margin:16px 0 6px}
-#reading-status,#reading-note{width:100%;font:14px Arial,sans-serif;color:#27312a;background:#fff;border:1px solid #daddd5;border-radius:3px;padding:10px}
-#reading-note{resize:vertical;line-height:1.5}
+.detail-status{display:inline-block;margin:0;padding:5px 10px;border-radius:99px;background:#eef1eb;color:#4e6652;font-size:13px}
+.detail-note{margin:0;padding:12px 14px;border-left:2px solid #b6c7b2;border-radius:0 5px 5px 0;background:#f7f6f0;color:#505951;font:15px/1.65 Georgia,"Times New Roman",serif}
 .detail-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:18px}
 .recommend-count{font-size:11px;color:#7b827b;line-height:1.4}
 .recommend-button{border:1px solid #daddd5;background:#fff;color:#344139;border-radius:3px;padding:9px 12px;font:13px Arial,sans-serif;white-space:nowrap;cursor:pointer}
@@ -43,7 +43,9 @@
 body.dark .back-link,body.dark .reading-heading>p,body.dark .detail-author,body.dark .recommend-count{color:#b4bcb4}
 body.dark .reading-heading h1{color:#aac2d1}
 body.dark .book-dialog{background:#262e29;color:#e6e9e4}
-body.dark #reading-status,body.dark #reading-note,body.dark .recommend-button{background:#202522;border-color:#535d55;color:#e6e9e4}
+body.dark .detail-status{background:#343e35;color:#c2d7c0}
+body.dark .detail-note{background:#202522;border-color:#627c62;color:#e6e9e4}
+body.dark .recommend-button{background:#202522;border-color:#535d55;color:#e6e9e4}
 body.dark .recommend-button[aria-pressed="true"]{background:#3c5140}
 @media(max-width:760px){.book-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:23px 16px}.book-cover{height:250px}.book-dialog[open]{grid-template-columns:.72fr 1.28fr}.detail-cover{min-height:320px}.detail-content{padding:32px 22px 22px}}
 @media(max-width:520px){.reading-page{width:calc(100% - 36px);padding-top:38px}.reading-heading{align-items:start;flex-direction:column;margin-bottom:24px}.reading-heading h1{font-size:42px}.book-cover{height:230px;padding:15px}.book-cover>b{font-size:21px}.cover-funeral>b{font-size:17px}.book-dialog[open]{display:block}.detail-cover{height:210px;min-height:0;padding:20px}.detail-cover .detail-cover-title{font-size:24px}.detail-content{padding:27px 20px 20px}.detail-content h2{font-size:22px}.dialog-close{position:fixed;right:max(24px,calc((100vw - 440px)/2));top:12px}}

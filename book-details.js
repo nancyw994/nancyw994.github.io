@@ -4,7 +4,6 @@ const dialog = document.querySelector('#book-dialog');
 const detailsCover = document.querySelector('#detail-cover');
 const titleField = document.querySelector('#detail-title');
 const authorField = document.querySelector('#detail-author');
-const editionSource = document.querySelector('#edition-source');
 const statusField = document.querySelector('#reading-status');
 const noteField = document.querySelector('#reading-note');
 const recommendButton = document.querySelector('#recommend-button');
@@ -27,15 +26,6 @@ document.querySelectorAll('[data-book]').forEach((coverButton) => {
     const book = books[currentBookId];
     titleField.textContent = book.title;
     authorField.textContent = book.author;
-    if (book.coverSourceUrl) {
-      editionSource.href = book.coverSourceUrl;
-      editionSource.textContent = `Edition and cover: ${book.coverSource}`;
-      editionSource.hidden = false;
-    } else {
-      editionSource.hidden = true;
-      editionSource.removeAttribute('href');
-      editionSource.textContent = '';
-    }
     detailsCover.className = `detail-cover ${book.coverClass || ''}`;
     detailsCover.replaceChildren();
 
@@ -58,8 +48,8 @@ document.querySelectorAll('[data-book]').forEach((coverButton) => {
       detailsCover.append(label, coverTitle, coverAuthor);
     }
 
-    statusField.value = localStorage.getItem(storageKey('status', currentBookId)) || '';
-    noteField.value = localStorage.getItem(storageKey('note', currentBookId)) || '';
+    statusField.textContent = book.status || 'Not set';
+    noteField.textContent = book.readingNote || '';
     renderRecommendation(currentBookId);
     dialog.showModal();
   });
@@ -68,12 +58,6 @@ document.querySelectorAll('[data-book]').forEach((coverButton) => {
 document.querySelector('.dialog-close').addEventListener('click', () => dialog.close());
 dialog.addEventListener('click', (event) => {
   if (event.target === dialog) dialog.close();
-});
-statusField.addEventListener('change', () => {
-  if (currentBookId) localStorage.setItem(storageKey('status', currentBookId), statusField.value);
-});
-noteField.addEventListener('input', () => {
-  if (currentBookId) localStorage.setItem(storageKey('note', currentBookId), noteField.value);
 });
 recommendButton.addEventListener('click', () => {
   if (!currentBookId) return;
