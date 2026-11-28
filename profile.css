@@ -20,7 +20,7 @@ body{background:#faf7ef}
 .theme-toggle{position:absolute;right:max(18px,calc((100vw - 1160px)/2));border:1px solid #d9ddd8;border-radius:3px;background:transparent;color:#515b53;padding:7px 11px;font:13px Arial,sans-serif;cursor:pointer}
 .theme-toggle:hover{background:#f0f1ed}
 .content-row{display:grid;grid-template-columns:150px minmax(0,1fr);gap:30px;padding:14px 0 38px}
-.subsection-title{font-size:19px;line-height:1.35;font-weight:500;margin:0;padding-top:4px}
+.subsection-title{font-size:19px;line-height:1.35;font-weight:700;margin:0;padding-top:4px}
 .subsection-note{font-size:13px;color:#777f78;margin:0 0 10px}
 .works-list{margin:0}
 .works-item{padding:12px 0}
