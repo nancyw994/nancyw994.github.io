@@ -39,3 +39,4 @@ Edit `index.html` to replace the bracketed placeholders with your introduction, 
 - **2026-11-27** — Switched the homepage avatar back to `headshot.png`.
 - **2026-11-27** — Removed the wave and bird animations from the intro background.
 - **2026-11-27** — Added Nancy’s GitHub and LinkedIn profile URLs to the homepage links.
+- **2026-11-27** — Added Nancy’s X profile URL to the homepage links.
