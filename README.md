@@ -34,3 +34,4 @@ Edit `index.html` to replace the bracketed placeholders with your introduction, 
 - **2026-11-27** — Refined the intro identity layout and added a bottom scroll cue linking to Works.
 - **2026-11-27** — Changed the intro heading to “Hello, I’m Nancy” and moved the portrait space below it.
 - **2026-11-27** — Added Nancy’s portrait as a square-cropped homepage avatar.
+- **2026-11-27** — Switched the homepage avatar to `headshot.png`, enlarged it, and renamed the Bookshelf section to Booklists across the site.
