@@ -17,7 +17,7 @@ body{background:#faf7ef}
 .site-brand:hover{text-decoration:underline;text-underline-offset:4px}
 .site-header nav{width:auto;height:100%;margin:0;justify-content:center;gap:54px}
 .site-header nav a{font-size:16px}
-.theme-toggle{position:absolute;right:max(18px,calc((100vw - 760px)/2));border:1px solid #d9ddd8;border-radius:3px;background:transparent;color:#515b53;padding:7px 11px;font:13px Arial,sans-serif;cursor:pointer}
+.theme-toggle{position:absolute;right:max(18px,calc((100vw - 1160px)/2));border:1px solid #d9ddd8;border-radius:3px;background:transparent;color:#515b53;padding:7px 11px;font:13px Arial,sans-serif;cursor:pointer}
 .theme-toggle:hover{background:#f0f1ed}
 .content-row{display:grid;grid-template-columns:150px minmax(0,1fr);gap:30px;padding:14px 0 38px}
 .subsection-title{font-size:19px;line-height:1.35;font-weight:500;margin:0;padding-top:4px}
