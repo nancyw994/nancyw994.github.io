@@ -11,9 +11,15 @@ const recommendCount = document.querySelector('#recommend-count');
 let currentBookId = null;
 
 const storageKey = (kind, id) => `nancy-books-${bookYear}-${kind}-${id}`;
+const readStorage = (key) => {
+  try { return window.localStorage.getItem(key); } catch { return null; }
+};
+const writeStorage = (key, value) => {
+  try { window.localStorage.setItem(key, value); } catch { /* Keep book details usable when storage is blocked. */ }
+};
 
 function renderRecommendation(id) {
-  const recommended = localStorage.getItem(storageKey('recommended', id)) === 'true';
+  const recommended = readStorage(storageKey('recommended', id)) === 'true';
   const count = recommended ? 1 : 0;
   recommendButton.setAttribute('aria-pressed', String(recommended));
   recommendButton.setAttribute('aria-label', recommended ? 'Remove recommendation' : 'Recommend this book');
@@ -23,7 +29,8 @@ function renderRecommendation(id) {
 document.querySelectorAll('[data-book]').forEach((coverButton) => {
   coverButton.addEventListener('click', () => {
     currentBookId = coverButton.dataset.book;
-    const book = books[currentBookId];
+    const book = books?.[currentBookId];
+    if (!book) return;
     titleField.textContent = book.title;
     authorField.textContent = book.author;
     detailsCover.className = `detail-cover ${book.coverClass || ''}`;
@@ -55,14 +62,21 @@ document.querySelectorAll('[data-book]').forEach((coverButton) => {
   });
 });
 
+document.querySelectorAll('.book-card').forEach((card) => {
+  card.addEventListener('click', (event) => {
+    if (event.target.closest('[data-book]')) return;
+    card.querySelector('[data-book]')?.click();
+  });
+});
+
 document.querySelector('.dialog-close').addEventListener('click', () => dialog.close());
 dialog.addEventListener('click', (event) => {
   if (event.target === dialog) dialog.close();
 });
 recommendButton.addEventListener('click', () => {
   if (!currentBookId) return;
-  const recommended = localStorage.getItem(storageKey('recommended', currentBookId)) === 'true';
-  localStorage.setItem(storageKey('recommended', currentBookId), String(!recommended));
+  const recommended = readStorage(storageKey('recommended', currentBookId)) === 'true';
+  writeStorage(storageKey('recommended', currentBookId), String(!recommended));
   renderRecommendation(currentBookId);
 });
 
@@ -71,9 +85,9 @@ function applyTheme(theme) {
   const dark = theme === 'dark';
   document.body.classList.toggle('dark', dark);
   themeToggle.setAttribute('aria-label', `Switch to ${dark ? 'light' : 'dark'} mode`);
-  localStorage.setItem('nancy-site-theme', theme);
+  writeStorage('nancy-site-theme', theme);
 }
-applyTheme(localStorage.getItem('nancy-site-theme') || 'light');
+applyTheme(readStorage('nancy-site-theme') || 'light');
 themeToggle.addEventListener('click', () => {
   applyTheme(document.body.classList.contains('dark') ? 'light' : 'dark');
 });
