@@ -13,7 +13,7 @@ body{background:#faf7ef}
 .hero-bio p{font-size:17px;line-height:1.7;color:#333b3b;margin:0 0 22px}
 .hero-bio p:last-child{margin-bottom:0}
 .site-header{height:66px;display:flex;align-items:center;justify-content:center}
-.site-brand{position:absolute;left:max(18px,calc((100vw - 1160px)/2));color:#365d76;text-decoration:none;text-transform:uppercase;font:700 18px/1 Arial,Helvetica,sans-serif;letter-spacing:-.045em}
+.site-brand{position:absolute;left:max(18px,calc((100vw - 1160px)/2));color:#365d76;text-decoration:none;font:700 18px/1 Arial,Helvetica,sans-serif;letter-spacing:-.045em}
 .site-brand:hover{color:#24495f;text-decoration:none}
 .site-header nav{width:auto;height:100%;margin:0;justify-content:center;gap:54px}
 .site-header nav a{font-size:16px}
