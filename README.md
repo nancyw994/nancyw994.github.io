@@ -31,3 +31,4 @@ Edit `index.html` to replace the bracketed placeholders with your introduction, 
 - **2026-11-27** — Added a swipeable, focused bookshelf carousel, separated Hobby illustrations into individual cards, and removed small preview labels.
 - **2026-11-27** — Replaced the homepage social-row Email link with a downloadable CV.
 - **2026-11-27** — Refined the header wordmark, added a portrait space, and applied a softly blurred background image to the introduction only.
+- **2026-11-27** — Refined the intro identity layout and added a bottom scroll cue linking to Works.
