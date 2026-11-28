@@ -55,4 +55,18 @@ window.bookData = {
     coverSource: 'Redwood Press · Stanford University Press',
     coverSourceUrl: 'https://www.degruyterbrill.com/document/doi/10.1515/9781503627772-fm/pdf',
   },
+  'aphorisms-wisdom-life': {
+    title: 'Aphorisms on the Wisdom of Life',
+    author: 'Arthur Schopenhauer · translated by T. Bailey Saunders',
+    cover: 'assets/books/aphorisms-wisdom-life.jpg',
+    coverSource: 'The Wisdom of Life · English edition',
+    coverSourceUrl: 'https://www.thuprai.com/book/the-wisdom-of-life/',
+  },
+  'myth-of-sisyphus': {
+    title: 'The Myth of Sisyphus',
+    author: 'Albert Camus · translated by Justin O’Brien',
+    cover: 'assets/books/myth-of-sisyphus.jpg',
+    coverSource: 'Penguin Books',
+    coverSourceUrl: 'https://www.penguin.co.uk/books/486855/the-myth-of-sisyphus-by-albert-camus/9780141023991',
+  },
 };

@@ -28,4 +28,11 @@ window.bookData = {
     coverSource: 'HarperCollins',
     coverSourceUrl: 'https://www.harpercollins.com/products/the-hard-thing-about-hard-things-ben-horowitz',
   },
+  justice: {
+    title: "Justice: What's the Right Thing to Do?",
+    author: 'Michael J. Sandel',
+    cover: 'assets/books/justice-sandel.jpg',
+    coverSource: 'Farrar, Straus and Giroux · Macmillan',
+    coverSourceUrl: 'https://us.macmillan.com/books/9781429952682/justice/',
+  },
 };

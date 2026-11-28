@@ -34,4 +34,11 @@ window.bookData = {
     coverSource: 'Penguin Random House',
     coverSourceUrl: 'https://www.penguinrandomhouse.com/books/85609/never-let-me-go-by-kazuo-ishiguro-with-a-new-introduction/9781400078776/',
   },
+  'tears-and-saints': {
+    title: 'Tears and Saints',
+    author: 'E. M. Cioran · translated by Ilinca Zarifopol-Johnston',
+    cover: 'assets/books/tears-and-saints.jpg',
+    coverSource: 'University of Chicago Press',
+    coverSourceUrl: 'https://press.uchicago.edu/ucp/books/book/chicago/T/bo3617453.html',
+  },
 };
