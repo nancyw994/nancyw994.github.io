@@ -41,4 +41,11 @@ window.bookData = {
     coverSource: 'University of Chicago Press',
     coverSourceUrl: 'https://press.uchicago.edu/ucp/books/book/chicago/T/bo3617453.html',
   },
+  'genius-madness': {
+    title: '天才在左，疯子在右',
+    author: '高铭',
+    cover: 'assets/books/genius-madness.jpg',
+    coverSource: '北京联合出版公司 · 纪念版',
+    coverSourceUrl: 'https://yuyi.com.sg/products/9787559620125',
+  },
 };

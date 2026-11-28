@@ -20,3 +20,4 @@ Edit `index.html` to replace the bracketed placeholders with your introduction, 
 - **2026-11-27** — Added How to Win Friends and Influence People to 2023 and Steve Jobs to 2025; added a hiking doodle to Hobby and replaced heart recommendations with a thumbs-up count.
 - **2026-11-27** — Added 始于极限 and A Matter of Death and Life to the 2025 list.
 - **2026-11-27** — Added Tears and Saints (2024), Aphorisms on the Wisdom of Life and The Myth of Sisyphus (2025), and Justice: What's the Right Thing to Do? (2026), with edition cover images.
+- **2026-11-27** — Added 天才在左，疯子在右 to the 2024 reading list with a publisher edition cover.
