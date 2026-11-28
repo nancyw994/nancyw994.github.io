@@ -37,4 +37,4 @@ Edit `index.html` to replace the bracketed placeholders with your introduction, 
 - **2026-11-27** — Switched the homepage avatar to `headshot.png`, enlarged it, and renamed the Bookshelf section to Booklists across the site.
 - **2026-11-27** — Changed the homepage avatar to the sailing photo from Downloads.
 - **2026-11-27** — Switched the homepage avatar back to `headshot.png`.
-- **2026-11-27** — Added gently animated waves and flying birds to the intro background.
+- **2026-11-27** — Removed the wave and bird animations from the intro background.
