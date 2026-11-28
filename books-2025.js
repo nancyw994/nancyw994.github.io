@@ -41,4 +41,18 @@ window.bookData = {
     coverSource: 'Simon & Schuster',
     coverSourceUrl: 'https://www.simonandschuster.com/books/Steve-Jobs/Walter-Isaacson/9781982176860',
   },
+  'starting-from-limit': {
+    title: 'Starting from the Limit: Feminist Correspondence',
+    author: 'Chizuko Ueno and Suzumi Suzuki · translated by Cao Yibing',
+    cover: 'assets/books/starting-from-limit.jpg',
+    coverSource: 'New Star Press · Simplified Chinese edition',
+    coverSourceUrl: 'https://unboundsf.co/en/products/%E5%A7%8B%E4%BA%8E%E6%9E%81%E9%99%90-9787513349369',
+  },
+  'matter-death-life': {
+    title: 'A Matter of Death and Life',
+    author: 'Irvin D. Yalom and Marilyn Yalom',
+    cover: 'assets/books/matter-death-life.jpg',
+    coverSource: 'Redwood Press · Stanford University Press',
+    coverSourceUrl: 'https://www.degruyterbrill.com/document/doi/10.1515/9781503627772-fm/pdf',
+  },
 };
