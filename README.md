@@ -25,3 +25,4 @@ Edit `index.html` to replace the bracketed placeholders with your introduction, 
 - **2026-11-27** — Added The Nvidia Way to the 2026 reading list.
 - **2026-11-27** — Moved Defending Jacob to 2024, added The Crowd: A Study of the Popular Mind to 2023, and set the 2025 grid to four columns.
 - **2026-11-27** — Added We Have No Idea and 看见 to the 2023 list; set the 2024 grid to four columns.
+- **2026-11-27** — Added How Will You Measure Your Life? to the 2026 reading list.

@@ -56,4 +56,11 @@ window.bookData = {
     coverSource: 'W. W. Norton & Company',
     coverSourceUrl: 'https://www.wiley.com/en-au/the-nvidia-way-jensen-huang-and-the-making-of-a-tech-giant-p-9781324086710',
   },
+  'measure-your-life': {
+    title: 'How Will You Measure Your Life?',
+    author: 'Clayton M. Christensen, James Allworth, and Karen Dillon',
+    cover: 'assets/books/measure-your-life.jpg',
+    coverSource: 'Harvard Business Review Press',
+    coverSourceUrl: 'https://store.hbr.org/product/how-will-you-measure-your-life/R1007B',
+  },
 };
