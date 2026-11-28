@@ -56,7 +56,7 @@ window.bookData = {
     coverSourceUrl: 'https://www.degruyterbrill.com/document/doi/10.1515/9781503627772-fm/pdf',
   },
   'aphorisms-wisdom-life': {
-    title: 'Aphorisms on the Wisdom of Life',
+    title: 'The Wisdom of Life',
     author: 'Arthur Schopenhauer · translated by T. Bailey Saunders',
     cover: 'assets/books/aphorisms-wisdom-life.jpg',
     coverSource: 'The Wisdom of Life · English edition',

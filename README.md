@@ -19,5 +19,5 @@ Edit `index.html` to replace the bracketed placeholders with your introduction, 
 - **2026-11-27** — Added The Three-Body Problem to the 2023 list, Never Let Me Go to 2024, and The Devotion of Suspect X to 2025; updated the 2026 title to Freedom of Money.
 - **2026-11-27** — Added How to Win Friends and Influence People to 2023 and Steve Jobs to 2025; added a hiking doodle to Hobby and replaced heart recommendations with a thumbs-up count.
 - **2026-11-27** — Added 始于极限 and A Matter of Death and Life to the 2025 list.
-- **2026-11-27** — Added Tears and Saints (2024), Aphorisms on the Wisdom of Life and The Myth of Sisyphus (2025), and Justice: What's the Right Thing to Do? (2026), with edition cover images.
+- **2026-11-27** — Added Tears and Saints (2024), The Wisdom of Life and The Myth of Sisyphus (2025), and Justice: What's the Right Thing to Do? (2026), with edition cover images.
 - **2026-11-27** — Added 天才在左，疯子在右 to the 2024 reading list with a publisher edition cover.
