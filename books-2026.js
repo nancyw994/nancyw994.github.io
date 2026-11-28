@@ -63,4 +63,11 @@ window.bookData = {
     coverSource: 'Harvard Business Review Press',
     coverSourceUrl: 'https://store.hbr.org/product/how-will-you-measure-your-life/R1007B',
   },
+  'only-paranoid-survive': {
+    title: 'Only the Paranoid Survive',
+    author: 'Andrew S. Grove',
+    cover: 'assets/books/only-paranoid-survive.jpg',
+    coverSource: 'Crown Business · Penguin Random House',
+    coverSourceUrl: 'https://www.penguinrandomhouse.com/books/72469/only-the-paranoid-survive-by-andrew-grove/9780385483827/',
+  },
 };

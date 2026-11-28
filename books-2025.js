@@ -69,4 +69,11 @@ window.bookData = {
     coverSource: 'Penguin Books',
     coverSourceUrl: 'https://www.penguin.co.uk/books/486855/the-myth-of-sisyphus-by-albert-camus/9780141023991',
   },
+  'high-output-management': {
+    title: 'High Output Management',
+    author: 'Andrew S. Grove',
+    cover: 'assets/books/high-output-management.jpg',
+    coverSource: 'Vintage Books · Penguin Random House',
+    coverSourceUrl: 'https://www.penguinrandomhouse.com/books/72467/high-output-management-by-andrew-s-grove-former-chairman-and-ceo-of-intel/?language=en',
+  },
 };
