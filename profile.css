@@ -35,7 +35,7 @@ body{background:#faf7ef}
 .subsection-note:has(.shelf-controls){display:flex;justify-content:space-between;align-items:center}
 .shelf-controls{display:flex;gap:7px}
 .shelf-caption{font-size:9px;color:#899089;padding-top:8px}
-.year-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:16px 0 34px}
+.year-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin:16px 0 34px}
 .year-card{min-width:0}
 .year-photo{height:155px;position:relative;display:flex;align-items:center;justify-content:center;gap:8px;overflow:hidden;background:#eee9dd;text-decoration:none}
 .year-photo:before{content:"";position:absolute;inset:0;background:linear-gradient(145deg,#ffffff55,transparent 60%),radial-gradient(ellipse at 50% 100%,#cfc7b2 0,transparent 70%)}
