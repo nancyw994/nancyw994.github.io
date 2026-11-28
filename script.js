@@ -11,6 +11,40 @@ themeToggle.addEventListener('click', () => {
   applyTheme(document.body.classList.contains('dark') ? 'light' : 'dark');
 });
 
+const yearRail = document.querySelector('.year-grid');
+if (yearRail) {
+  const yearCards = [...yearRail.querySelectorAll('.year-card')];
+  const controls = [...document.querySelectorAll('[data-shelf-step]')];
+  const nearestYearIndex = () => {
+    const railCenter = yearRail.getBoundingClientRect().left + yearRail.clientWidth / 2;
+    return yearCards.reduce((nearest, card, index) => {
+      const cardCenter = card.getBoundingClientRect().left + card.offsetWidth / 2;
+      const nearestCenter = yearCards[nearest].getBoundingClientRect().left + yearCards[nearest].offsetWidth / 2;
+      return Math.abs(cardCenter - railCenter) < Math.abs(nearestCenter - railCenter) ? index : nearest;
+    }, 0);
+  };
+  const updateYearControls = () => {
+    const index = nearestYearIndex();
+    yearCards.forEach((card, cardIndex) => card.classList.toggle('is-active', cardIndex === index));
+    controls.forEach((button) => {
+      const step = Number(button.dataset.shelfStep);
+      button.disabled = index + step < 0 || index + step >= yearCards.length;
+    });
+  };
+  let updateFrame = 0;
+  yearRail.addEventListener('scroll', () => {
+    if (!updateFrame) updateFrame = requestAnimationFrame(() => {
+      updateFrame = 0;
+      updateYearControls();
+    });
+  }, { passive: true });
+  controls.forEach((button) => button.addEventListener('click', () => {
+    const next = Math.max(0, Math.min(yearCards.length - 1, nearestYearIndex() + Number(button.dataset.shelfStep)));
+    yearCards[next].scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+  }));
+  updateYearControls();
+}
+
 const bookLists = document.querySelector('.book-lists');
 const yearLinks = document.querySelectorAll('[data-book-year]');
 let openBookYear = null;

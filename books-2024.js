@@ -55,4 +55,11 @@ window.bookData = {
     coverSource: 'Delacorte Press · Random House',
     coverSourceUrl: 'https://www.williamlanday.com/books/defending-jacob/',
   },
+  'economy-grows-crashes': {
+    title: 'How an Economy Grows and Why It Crashes',
+    author: 'Peter D. Schiff and Andrew J. Schiff',
+    cover: 'assets/books/economy-grows-crashes.jpg',
+    coverSource: 'Wiley',
+    coverSourceUrl: 'https://www.wiley.com/en-us/how-an-economy-grows-and-why-it-crashes-p-9780470526705',
+  },
 };

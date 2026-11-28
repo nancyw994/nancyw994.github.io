@@ -27,3 +27,5 @@ Edit `index.html` to replace the bracketed placeholders with your introduction, 
 - **2026-11-27** — Added We Have No Idea and 看见 to the 2023 list; set the 2024 grid to four columns.
 - **2026-11-27** — Added How Will You Measure Your Life? to the 2026 reading list.
 - **2026-11-27** — Added Only the Paranoid Survive to 2026 and High Output Management to 2025.
+- **2026-11-27** — Added How an Economy Grows and Why It Crashes to the 2024 list.
+- **2026-11-27** — Added a swipeable, focused bookshelf carousel, separated Hobby illustrations into individual cards, and removed small preview labels.
