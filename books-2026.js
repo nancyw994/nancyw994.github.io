@@ -4,8 +4,7 @@ window.bookData = {
     author: 'Changpeng Zhao (CZ)',
     status: 'Not set',
     readingNote: 'I’m curious how CZ tells his own story, especially where money, risk, and power overlap.',
-    cover: 'assets/books/freedom-of-money.jpg',
-    coverFit: 'cover-wide',
+    cover: 'assets/books/freedom-of-money-trim.jpg',
   },
   letters: {
     title: 'Letters Home of Zeng Guofan',

@@ -7,6 +7,20 @@ body{background:#faf7ef;background-image:radial-gradient(ellipse at 7% 18%,rgba(
 .hero{position:relative;isolation:isolate;min-height:calc(100vh - 66px);min-height:calc(100svh - 66px);padding-top:80px;padding-bottom:78px;display:grid;grid-template-columns:.82fr 1.18fr;gap:92px;align-items:center}
 .hero:before{content:"";position:absolute;z-index:-1;top:-10px;bottom:-10px;left:calc((100% - 100vw)/2);right:calc((100% - 100vw)/2);background:linear-gradient(115deg,#faf7ef55,#faf7ef22),url("assets/main_bg.png") center/cover no-repeat;filter:blur(3px);opacity:.96}
 .hero>*{position:relative;z-index:1}
+.floating-dragons{position:fixed;inset:0;z-index:4;pointer-events:none;opacity:0;visibility:hidden;transition:opacity .45s ease,visibility .45s ease}
+.floating-dragons.is-visible{opacity:1;visibility:visible}
+.floating-dragon{position:absolute;width:clamp(42px,calc((100vw - 1160px)/2 - 8px),126px);aspect-ratio:3/2;opacity:.95}
+.dragon-sprite{display:block;width:100%;height:100%;background-size:200% 100%;background-repeat:no-repeat;animation:dragon-wing-flap .72s steps(1,end) infinite alternate}
+.floating-dragon-dark .dragon-sprite{background-image:url("assets/dragon-dark-flap.png");background-position:left center}
+.floating-dragon-light .dragon-sprite{background-image:url("assets/dragon-light-flap.png");background-position:left center;animation-duration:.86s;animation-delay:-.28s}
+.floating-dragon-dark{top:82px;left:8px;transform:scaleX(-1);animation:dark-dragon-drift 4.2s ease-in-out infinite}
+.floating-dragon-light{right:8px;bottom:20px;animation:light-dragon-drift 4.8s ease-in-out infinite}
+@keyframes dragon-wing-flap{from{background-position:left center}to{background-position:right center}}
+@keyframes dark-dragon-drift{0%,100%{transform:translateY(0) scaleX(-1) rotate(-2deg)}50%{transform:translateY(9px) scaleX(-1) rotate(2deg)}}
+@keyframes light-dragon-drift{0%,100%{transform:translateY(0) rotate(2deg)}50%{transform:translateY(-10px) rotate(-2deg)}}
+body.dark .floating-dragon{opacity:.84}
+@media(max-width:1279px){.floating-dragons{display:none}}
+@media(prefers-reduced-motion:reduce){.floating-dragon,.dragon-sprite{animation:none!important}}
 .hero-scroll{z-index:2}
 .hero-scroll{position:absolute!important;left:50%;bottom:20px;transform:translateX(-50%);width:38px;height:38px;border:1px solid #365d7644;border-radius:50%;display:grid;place-items:center;color:#365d76;text-decoration:none;font:24px/1 "DM Sans",Arial,sans-serif;transition:background .18s,color .18s,transform .18s}
 .hero-scroll:hover{background:#365d76;color:#fff;transform:translate(-50%,3px)}
@@ -149,7 +163,7 @@ body.dark .year-card{background:#292f2a;border-color:#424a44}
 .hobby-icon{display:block;width:100%;height:110px;fill:none;stroke:#637b69;stroke-width:2.3;stroke-linecap:round;stroke-linejoin:round}
 .nature-icon{stroke:#718775}
 .ideas-icon{stroke:#b67e68}
-.hobby-card h3{font-size:14px;line-height:1.35;font-weight:500;margin:8px 0 0}
+.hobby-card h3{font-size:14px;line-height:1.35;font-weight:500;margin:8px 0 0;text-align:center}
 body.dark .hobby-card{background:#292f2a;border-color:#424a44}
 body.dark{background-image:radial-gradient(ellipse at 8% 20%,rgba(159,105,83,.08),transparent 25%),radial-gradient(ellipse at 91% 55%,rgba(85,125,141,.09),transparent 27%),radial-gradient(ellipse at 50% 95%,rgba(108,137,102,.07),transparent 24%)}
 body.dark .work-section:before,body.dark .shelf-section:before,body.dark .elsewhere-section:before{opacity:.34}
