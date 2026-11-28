@@ -49,4 +49,11 @@ window.bookData = {
     coverSource: 'Simon & Schuster',
     coverSourceUrl: 'https://www.simonandschuster.com/books/How-to-Win-Friends-and-Influence-People/Dale-Carnegie/Dale-Carnegie-Books/9781982171452',
   },
+  'the-crowd': {
+    title: 'The Crowd: A Study of the Popular Mind',
+    author: 'Gustave Le Bon',
+    cover: 'assets/books/the-crowd.jpg',
+    coverSource: 'Dover Publications',
+    coverSourceUrl: 'https://www.walmart.com/ip/The-Crowd-A-Study-of-the-Popular-Mind-Paperback-9780486419565/1264492',
+  },
 };

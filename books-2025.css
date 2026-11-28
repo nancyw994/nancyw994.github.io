@@ -1,4 +1,4 @@
-.book-grid-2025{grid-template-columns:repeat(3,minmax(0,1fr));max-width:820px}
+.book-grid-2025{grid-template-columns:repeat(4,minmax(0,1fr));max-width:none}
 .book-grid-2024{grid-template-columns:repeat(3,minmax(0,1fr))}
 .book-grid-2026{grid-template-columns:repeat(4,minmax(0,1fr))}
 .real-cover-button{padding:0;background:#ebe8df;overflow:hidden}

@@ -48,4 +48,11 @@ window.bookData = {
     coverSource: '北京联合出版公司 · 纪念版',
     coverSourceUrl: 'https://yuyi.com.sg/products/9787559620125',
   },
+  'defending-jacob': {
+    title: 'Defending Jacob',
+    author: 'William Landay',
+    cover: 'assets/books/defending-jacob.jpg',
+    coverSource: 'Delacorte Press · Random House',
+    coverSourceUrl: 'https://www.williamlanday.com/books/defending-jacob/',
+  },
 };

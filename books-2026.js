@@ -42,13 +42,6 @@ window.bookData = {
     coverSource: '云南人民出版社',
     coverSourceUrl: 'https://book.douban.com/subject/35635639/',
   },
-  'defending-jacob': {
-    title: 'Defending Jacob',
-    author: 'William Landay',
-    cover: 'assets/books/defending-jacob.jpg',
-    coverSource: 'Delacorte Press · Random House',
-    coverSourceUrl: 'https://www.williamlanday.com/books/defending-jacob/',
-  },
   'just-mercy': {
     title: 'Just Mercy: A Story of Justice and Redemption',
     author: 'Bryan Stevenson',
