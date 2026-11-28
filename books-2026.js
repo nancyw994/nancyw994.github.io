@@ -56,4 +56,11 @@ window.bookData = {
     coverSource: 'One World · Penguin Random House',
     coverSourceUrl: 'https://penguinrandomhousehighereducation.com/book/?isbn=9780812994520',
   },
+  'nvidia-way': {
+    title: 'The Nvidia Way: Jensen Huang and the Making of a Tech Giant',
+    author: 'Tae Kim',
+    cover: 'assets/books/nvidia-way.jpg',
+    coverSource: 'W. W. Norton & Company',
+    coverSourceUrl: 'https://www.wiley.com/en-au/the-nvidia-way-jensen-huang-and-the-making-of-a-tech-giant-p-9781324086710',
+  },
 };
