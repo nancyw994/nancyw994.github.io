@@ -34,4 +34,11 @@ window.bookData = {
     coverSource: 'Macmillan · Minotaur Books',
     coverSourceUrl: 'https://us.macmillan.com/books/9781429992312/thedevotionofsuspectx/',
   },
+  'steve-jobs': {
+    title: 'Steve Jobs',
+    author: 'Walter Isaacson',
+    cover: 'assets/books/steve-jobs.jpg',
+    coverSource: 'Simon & Schuster',
+    coverSourceUrl: 'https://www.simonandschuster.com/books/Steve-Jobs/Walter-Isaacson/9781982176860',
+  },
 };

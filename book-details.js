@@ -15,11 +15,10 @@ const storageKey = (kind, id) => `nancy-books-${bookYear}-${kind}-${id}`;
 
 function renderRecommendation(id) {
   const recommended = localStorage.getItem(storageKey('recommended', id)) === 'true';
+  const count = recommended ? 1 : 0;
   recommendButton.setAttribute('aria-pressed', String(recommended));
-  recommendButton.textContent = recommended ? '♥ Recommended' : '♡ Recommend';
-  recommendCount.textContent = recommended
-    ? 'You recommended this · saved in this browser'
-    : 'No recommendations saved in this browser yet';
+  recommendButton.textContent = recommended ? '👍 Recommended' : '👍 Recommend';
+  recommendCount.textContent = String(count);
 }
 
 document.querySelectorAll('[data-book]').forEach((coverButton) => {

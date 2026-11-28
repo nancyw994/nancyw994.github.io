@@ -42,4 +42,11 @@ window.bookData = {
     coverSource: 'Macmillan · Tor Books',
     coverSourceUrl: 'https://us.macmillan.com/books/9780765382030/thethreebodyproblem/',
   },
+  'how-to-win': {
+    title: 'How to Win Friends and Influence People',
+    author: 'Dale Carnegie',
+    cover: 'assets/books/how-to-win-friends.jpg',
+    coverSource: 'Simon & Schuster',
+    coverSourceUrl: 'https://www.simonandschuster.com/books/How-to-Win-Friends-and-Influence-People/Dale-Carnegie/Dale-Carnegie-Books/9781982171452',
+  },
 };
