@@ -17,7 +17,7 @@ function renderRecommendation(id) {
   const recommended = localStorage.getItem(storageKey('recommended', id)) === 'true';
   const count = recommended ? 1 : 0;
   recommendButton.setAttribute('aria-pressed', String(recommended));
-  recommendButton.textContent = recommended ? '👍 Recommended' : '👍 Recommend';
+  recommendButton.textContent = recommended ? '👍 Good ✓' : '👍 Good';
   recommendCount.textContent = String(count);
 }
 
@@ -86,7 +86,6 @@ const themeToggle = document.querySelector('.theme-toggle');
 function applyTheme(theme) {
   const dark = theme === 'dark';
   document.body.classList.toggle('dark', dark);
-  themeToggle.textContent = dark ? 'Light' : 'Dark';
   themeToggle.setAttribute('aria-label', `Switch to ${dark ? 'light' : 'dark'} mode`);
   localStorage.setItem('nancy-site-theme', theme);
 }
