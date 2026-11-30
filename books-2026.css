@@ -39,6 +39,7 @@
 .detail-author{font-size:14px;color:#747c75;margin:0 0 24px}
 .field-label{display:block;font-size:12px;font-weight:600;margin:16px 0 6px}
 .detail-status{display:inline-block;margin:0;padding:5px 10px;border-radius:99px;background:#eef1eb;color:#4e6652;font-size:13px}
+.detail-note{margin:0;min-height:1.65em;padding:12px 14px;border-left:2px solid #b6c7b2;border-radius:0 5px 5px 0;background:#f7f6f0;color:#505951;font:15px/1.65 Georgia,"Times New Roman",serif}
 .detail-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:18px}
 .recommend-count{font-size:11px;color:#7b827b;line-height:1.4}
 .recommend-button{border:1px solid #daddd5;background:#fff;color:#344139;border-radius:3px;padding:9px 12px;font:13px Arial,sans-serif;white-space:nowrap;cursor:pointer}
@@ -50,6 +51,7 @@ body.dark .back-link,body.dark .reading-heading>p,body.dark .detail-author,body.
 body.dark .reading-heading h1{color:#aac2d1}
 body.dark .book-dialog{background:#262e29;color:#e6e9e4}
 body.dark .detail-status{background:#343e35;color:#c2d7c0}
+body.dark .detail-note{background:#202522;border-color:#627c62;color:#e6e9e4}
 body.dark .recommend-button{background:#202522;border-color:#535d55;color:#e6e9e4}
 body.dark .recommend-button[aria-pressed="true"]{background:#3c5140}
 @media(max-width:760px){.book-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:23px 16px}.book-cover{height:215px}.book-dialog[open]{grid-template-columns:.72fr 1.28fr}.detail-cover{min-height:320px}.detail-content{padding:32px 22px 22px}}
