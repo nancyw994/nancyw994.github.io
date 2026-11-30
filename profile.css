@@ -230,6 +230,7 @@ body.dark .theme-toggle:hover{background:#374039}
 body.dark .theme-toggle-icon{background:linear-gradient(90deg,transparent 0 50%,currentColor 50% 100%)}
 body.dark .research-card{background:transparent;border-color:transparent}
 body.dark .project-feature-name .research-status{color:#b6bcb6}
+body.dark .project-feature-content>p{color:#d9dfda}
 body.dark .research-visual{background:#252b26;border-color:#4b554b}
 body.dark .research-copy h3,body.dark .research-copy p{color:#e6e9e4}
 body.dark .research-copy p.research-subtitle{color:#b6c0b7}
