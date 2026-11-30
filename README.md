@@ -1,10 +1,30 @@
-# Nancy Wu — personal site
+# Nancy Wu — Personal Website
 
-A simple, responsive static website. Open `index.html` directly or serve this folder with a static file server.
+Personal website for Nancy Wu, a Computer Science and Robotics student at Johns Hopkins University, specializing in the Perception and Cognitive Systems track. The portfolio and bookshelf are built with static HTML, CSS, and JavaScript and published with GitHub Pages.
 
-## Update the content
+Live: https://nancyw994.github.io/
 
-Edit `index.html` to replace the bracketed placeholders with your introduction, works, projects, and interests. Replace the sample project and social links with your own URLs. The 2023 through 2026 bookshelf cards open separate pages. Edit each `books-<year>.html` and matching `books-<year>.js` file to update that year's cards and author details.
+## Contents
 
-`styles.css` contains the section styles, while `profile.css` contains the two-column introduction layout and year book cards. The `books-<year>.css` files style each book-list page. Each `books-<year>.js` file stores the books, one-sentence reading notes, and read-only statuses; edit those files to update them. Visitors can open book details but there are no outbound book links or public status and note editors. Recommendations are saved in each visitor's browser and are not shared. The year lists use book cover images stored in `assets/books/`. No build step or dependencies are required.
+| File | Purpose |
+| --- | --- |
+| `index.html` | Homepage with introduction, research and professional experience, projects, bookshelf, and hobbies |
+| `styles.css` | Shared site styles, colors, typography, and responsive behavior |
+| `profile.css` | Homepage layout, watercolor details, and visual effects |
+| `script.js` | Homepage interactions, including theme and bookshelf controls |
+| `dragon-scroll.js` | Animated dragon behavior while scrolling |
+| `books-2023.html`–`books-2026.html` | Yearly bookshelf pages and book detail dialogs |
+| `books-2023.js`–`books-2026.js` | Book data, reading status, and personal thoughts for each year |
+| `books-2025.css`, `books-2026.css` | Year-specific bookshelf presentation styles |
+| `book-details.js` | Book detail behavior and shared likes interaction |
+| `likes-config.js` | Shared book-likes API configuration |
+| `assets/headshot.png` | Homepage profile photo |
+| `assets/main_bg.png` | Watercolor homepage background |
+| `assets/books/` | Book cover images used in the bookshelf |
+| `assets/omni-reason-full-demo.mp4` | Omni-Reason research demo video |
+| `assets/dragon-*.png`, `assets/book-buddies-reading.png` | Animated dragons and bookshelf illustration |
+| `assets/favicon-watercolor.png` | Website favicon |
+| `robots.txt`, `sitemap.xml` | Search crawler guidance and sitemap |
+| `backend/template.yaml`, `backend/README.md` | AWS infrastructure template and setup notes for shared book likes |
 
+No frontend build step or package dependencies are required. To preview locally, run `python3 -m http.server 8000` from the repository root and open http://localhost:8000.
