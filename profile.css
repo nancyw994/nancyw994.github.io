@@ -71,8 +71,7 @@ body.dark .floating-dragon{opacity:.84}
 .research-copy h3{margin:0;color:#242824;font:600 clamp(20px,2vw,24px)/1.25 "Playfair Display",Georgia,serif;letter-spacing:-.02em}
 .research-status{display:inline-block;margin-top:12px;padding:4px 12px;border:1px solid #e5e0d5;border-radius:6px;background:#f5f3ed;color:#5d5a51;font-size:14px;font-weight:600}
 .research-copy p{max-width:540px;margin:12px 0 20px;color:#4b514d;font-size:15px;line-height:1.65}
-.research-topics{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin:0 0 18px}
-.research-topics span{margin-right:3px;color:#778078;font-size:12px;font-weight:600}
+.research-topics{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin:10px 0 2px}
 .research-topics b{padding:5px 9px;border:1px solid #e7e4dc;border-radius:999px;background:#f8f7f2;color:#59625c;font-size:12px;font-weight:500}
 .research-links{display:flex;flex-wrap:wrap;gap:10px 18px;padding-top:16px;border-top:1px solid #e8e5dc}
 .research-links a{color:#8f4b35;text-decoration:none;font-size:14px;font-weight:500;transition:color .18s ease}
@@ -201,7 +200,6 @@ body.dark .theme-toggle-icon{background:linear-gradient(90deg,transparent 0 50%,
 body.dark .research-card{background:radial-gradient(ellipse at 4% 4%,rgba(183,124,96,.11),transparent 40%),radial-gradient(ellipse at 95% 96%,rgba(94,133,112,.12),transparent 42%),#292f2a;border-color:#424a44}
 body.dark .research-visual{background:#252b26;border-color:#4b554b}
 body.dark .research-copy h3,body.dark .research-copy p{color:#e6e9e4}
-body.dark .research-topics span{color:#aab4aa}
 body.dark .research-topics b{background:#303832;border-color:#485149;color:#d1d9d0}
 body.dark .research-links{border-color:#424a44}
 body.dark .research-links a{color:#d39a83}
