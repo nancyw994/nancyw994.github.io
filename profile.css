@@ -72,7 +72,7 @@ body.dark .floating-dragon{opacity:.84}
 .project-feature-meta>a:hover{text-decoration:underline}
 .research-card{display:grid;grid-template-columns:minmax(180px,.5fr) minmax(0,1.5fr);gap:24px;align-items:start;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none}
 .research-feature{margin:32px 0}
-.research-text-card{display:block;margin:28px 0 38px}
+.research-text-card{display:block;margin:28px 0 30px;padding-bottom:26px;border-bottom:1px solid var(--line)}
 .research-visual{position:relative;aspect-ratio:960/544;border:1px solid #e6e2d8;border-radius:12px;overflow:hidden;background:#e9eee8}
 .research-video-link{display:block;cursor:pointer}
 .research-video-link:focus-visible{outline:3px solid #8f4b35;outline-offset:3px}
