@@ -64,11 +64,12 @@ body.dark .floating-dragon{opacity:.84}
 .project-item>a{font-size:12px;color:#3d6a88;text-decoration:none;padding-top:2px}
 .project-item>a:hover{text-decoration:underline}
 .project-feature{display:grid;grid-template-columns:minmax(150px,.36fr) minmax(0,1fr);gap:22px;padding:16px 0 24px;border-bottom:1px solid var(--line)}
-.project-feature h3{margin:0 0 7px;color:#3d6a88;font:600 17px/1.35 "Playfair Display",Georgia,serif;letter-spacing:-.02em}
+.project-feature h3{margin:0 0 7px;color:#3d6a88;font:500 clamp(20px,2.2vw,32px)/1.35 "DM Sans",Arial,sans-serif;letter-spacing:-.02em}
 .project-feature h3 a{color:inherit;text-decoration:none}
 .project-feature h3 a:hover{color:#24495f}
-.project-feature-content>p{max-width:900px;margin:0 0 14px;color:#4b514d;font-size:14px;line-height:1.6}
-.project-stack{display:block;color:#737b74;font-size:14px;line-height:1.5}
+.project-feature-name .research-status{display:block;width:max-content;margin-top:8px;padding:0;border:0;background:transparent;color:#737b74;font-size:clamp(16px,1.5vw,22px);font-weight:400}
+.project-feature-content>p{max-width:1100px;margin:0 0 14px;color:#3f4844;font-size:clamp(18px,2vw,28px);line-height:1.6}
+.project-stack{display:block;color:#737b74;font-size:clamp(16px,1.5vw,21px);line-height:1.5}
 .project-feature-links{display:flex;flex-wrap:wrap;gap:14px;margin-top:8px}
 .project-feature-links>a{color:#8f4b35;font-size:15px;text-decoration:none}
 .project-feature-links>a:hover{color:#693522;text-decoration:underline}
@@ -217,6 +218,7 @@ body.dark .theme-toggle{background:#2c332d;color:#e6e9e4;box-shadow:0 3px 12px #
 body.dark .theme-toggle:hover{background:#374039}
 body.dark .theme-toggle-icon{background:linear-gradient(90deg,transparent 0 50%,currentColor 50% 100%)}
 body.dark .research-card{background:transparent;border-color:transparent}
+body.dark .project-feature-name .research-status{color:#b6bcb6}
 body.dark .research-visual{background:#252b26;border-color:#4b554b}
 body.dark .research-copy h3,body.dark .research-copy p{color:#e6e9e4}
 body.dark .research-copy p.research-subtitle{color:#b6c0b7}
