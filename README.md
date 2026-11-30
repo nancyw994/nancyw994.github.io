@@ -1,6 +1,6 @@
 # Nancy Wu — Personal Website
 
-Personal website for Nancy Wu, a Computer Science and Robotics student at Johns Hopkins University, specializing in the Perception and Cognitive Systems track. The portfolio and bookshelf are built with static HTML, CSS, and JavaScript and published with GitHub Pages.
+Personal website for Nancy Wu, a Computer Science and Robotics student at Johns Hopkins University.
 
 Live: https://nancyw994.github.io/
 
