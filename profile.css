@@ -58,6 +58,7 @@ body.dark .floating-dragon{opacity:.84}
 .works-item{padding:12px 0}
 .project-row{border-top:1px solid var(--line);padding-top:32px}
 .projects-list{border-top:0}
+.projects-list>.project-feature:last-child{border-bottom:0}
 .project-item{display:grid;grid-template-columns:minmax(0,1fr) 52px 92px;gap:12px;align-items:start;padding:14px 0;border-bottom:1px solid var(--line)}
 .project-item h3{font-size:15px;font-weight:500;margin:0 0 3px}
 .project-item p{font-size:14px;color:#4b514d;margin:0;line-height:1.6}
