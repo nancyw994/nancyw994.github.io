@@ -1,0 +1,222 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Description: Shared, per-visitor book likes for nancyw994.github.io
+Parameters:
+  AllowedOrigin:
+    Type: String
+    Default: https://nancyw994.github.io
+Resources:
+  LikesTable:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions:
+        - AttributeName: PK
+          AttributeType: S
+        - AttributeName: SK
+          AttributeType: S
+      KeySchema:
+        - AttributeName: PK
+          KeyType: HASH
+        - AttributeName: SK
+          KeyType: RANGE
+      SSESpecification:
+        SSEEnabled: true
+
+  LikesFunctionRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: '2012-10-17'
+        Statement:
+          - Effect: Allow
+            Principal:
+              Service: lambda.amazonaws.com
+            Action: sts:AssumeRole
+      ManagedPolicyArns:
+        - arn:aws:iam::aws:policy/service-role/AWSLambdaBasicExecutionRole
+      Policies:
+        - PolicyName: BookLikesTableAccess
+          PolicyDocument:
+            Version: '2012-10-17'
+            Statement:
+              - Effect: Allow
+                Action:
+                  - dynamodb:GetItem
+                  - dynamodb:TransactWriteItems
+                Resource: !GetAtt LikesTable.Arn
+
+  LikesFunction:
+    Type: AWS::Lambda::Function
+    Properties:
+      Runtime: python3.12
+      Handler: index.handler
+      Role: !GetAtt LikesFunctionRole.Arn
+      Timeout: 10
+      MemorySize: 128
+      Environment:
+        Variables:
+          TABLE_NAME: !Ref LikesTable
+          ALLOWED_ORIGIN: !Ref AllowedOrigin
+      Code:
+        ZipFile: |
+          import base64
+          import json
+          import os
+          import re
+          import boto3
+          from botocore.exceptions import ClientError
+
+          dynamodb = boto3.client("dynamodb")
+          table_name = os.environ["TABLE_NAME"]
+          allowed_origin = os.environ["ALLOWED_ORIGIN"]
+          id_pattern = re.compile(r"^[a-zA-Z0-9_-]{1,100}$")
+
+          def response(status, payload, origin):
+              headers = {"Content-Type": "application/json", "Vary": "Origin"}
+              if origin == allowed_origin:
+                  headers["Access-Control-Allow-Origin"] = allowed_origin
+              return {"statusCode": status, "headers": headers, "body": json.dumps(payload)}
+
+          def current_state(book_id, voter_id):
+              pk = {"S": "BOOK#" + book_id}
+              count_item = dynamodb.get_item(
+                  TableName=table_name,
+                  Key={"PK": pk, "SK": {"S": "COUNT"}},
+                  ConsistentRead=True,
+              ).get("Item", {})
+              vote_item = dynamodb.get_item(
+                  TableName=table_name,
+                  Key={"PK": pk, "SK": {"S": "VOTE#" + voter_id}},
+                  ConsistentRead=True,
+              ).get("Item")
+              return {"count": int(count_item.get("count", {}).get("N", "0")), "liked": vote_item is not None}
+
+          def handler(event, context):
+              origin = (event.get("headers") or {}).get("origin", "")
+              path_params = event.get("pathParameters") or {}
+              book_id = path_params.get("bookId", "")
+              if not id_pattern.fullmatch(book_id):
+                  return response(400, {"error": "Invalid book id"}, origin)
+
+              method = event.get("requestContext", {}).get("http", {}).get("method", "")
+              query = event.get("queryStringParameters") or {}
+              if method == "GET":
+                  voter_id = query.get("voterId", "")
+                  if not id_pattern.fullmatch(voter_id):
+                      return response(400, {"error": "Invalid voter id"}, origin)
+                  return response(200, current_state(book_id, voter_id), origin)
+
+              if method != "POST":
+                  return response(405, {"error": "Method not allowed"}, origin)
+
+              raw_body = event.get("body") or "{}"
+              if event.get("isBase64Encoded"):
+                  raw_body = base64.b64decode(raw_body).decode("utf-8")
+              try:
+                  body = json.loads(raw_body)
+              except (TypeError, ValueError):
+                  return response(400, {"error": "Invalid JSON"}, origin)
+
+              voter_id = body.get("voterId", "")
+              liked = body.get("liked")
+              if not id_pattern.fullmatch(voter_id) or not isinstance(liked, bool):
+                  return response(400, {"error": "Invalid vote"}, origin)
+
+              key = {"PK": {"S": "BOOK#" + book_id}, "SK": {"S": "COUNT"}}
+              vote_key = {"PK": key["PK"], "SK": {"S": "VOTE#" + voter_id}}
+              try:
+                  if liked:
+                      dynamodb.transact_write_items(TransactItems=[
+                          {"Update": {
+                              "TableName": table_name,
+                              "Key": key,
+                              "UpdateExpression": "SET #count = if_not_exists(#count, :zero) + :one",
+                              "ExpressionAttributeNames": {"#count": "count"},
+                              "ExpressionAttributeValues": {":zero": {"N": "0"}, ":one": {"N": "1"}},
+                          }},
+                          {"Put": {
+                              "TableName": table_name,
+                              "Item": vote_key,
+                              "ConditionExpression": "attribute_not_exists(PK)",
+                          }},
+                      ])
+                  else:
+                      dynamodb.transact_write_items(TransactItems=[
+                          {"Update": {
+                              "TableName": table_name,
+                              "Key": key,
+                              "UpdateExpression": "SET #count = #count - :one",
+                              "ConditionExpression": "#count > :zero",
+                              "ExpressionAttributeNames": {"#count": "count"},
+                              "ExpressionAttributeValues": {":zero": {"N": "0"}, ":one": {"N": "1"}},
+                          }},
+                          {"Delete": {
+                              "TableName": table_name,
+                              "Key": vote_key,
+                              "ConditionExpression": "attribute_exists(PK)",
+                          }},
+                      ])
+              except ClientError as error:
+                  if error.response.get("Error", {}).get("Code") != "TransactionCanceledException":
+                      raise
+              return response(200, current_state(book_id, voter_id), origin)
+
+  LikesApi:
+    Type: AWS::ApiGatewayV2::Api
+    Properties:
+      Name: nancy-book-likes
+      ProtocolType: HTTP
+      CorsConfiguration:
+        AllowOrigins:
+          - !Ref AllowedOrigin
+        AllowMethods:
+          - GET
+          - POST
+        AllowHeaders:
+          - content-type
+        MaxAge: 600
+
+  LikesIntegration:
+    Type: AWS::ApiGatewayV2::Integration
+    Properties:
+      ApiId: !Ref LikesApi
+      IntegrationType: AWS_PROXY
+      IntegrationUri: !GetAtt LikesFunction.Arn
+      PayloadFormatVersion: '2.0'
+
+  GetLikesRoute:
+    Type: AWS::ApiGatewayV2::Route
+    Properties:
+      ApiId: !Ref LikesApi
+      RouteKey: 'GET /likes/{bookId}'
+      Target: !Sub integrations/${LikesIntegration}
+
+  SetLikeRoute:
+    Type: AWS::ApiGatewayV2::Route
+    Properties:
+      ApiId: !Ref LikesApi
+      RouteKey: 'POST /likes/{bookId}'
+      Target: !Sub integrations/${LikesIntegration}
+
+  LikesStage:
+    Type: AWS::ApiGatewayV2::Stage
+    Properties:
+      ApiId: !Ref LikesApi
+      StageName: '$default'
+      AutoDeploy: true
+      DefaultRouteSettings:
+        ThrottlingBurstLimit: 30
+        ThrottlingRateLimit: 10
+
+  LikesInvokePermission:
+    Type: AWS::Lambda::Permission
+    Properties:
+      Action: lambda:InvokeFunction
+      FunctionName: !Ref LikesFunction
+      Principal: apigateway.amazonaws.com
+      SourceArn: !Sub arn:${AWS::Partition}:execute-api:${AWS::Region}:${AWS::AccountId}:${LikesApi}/*/*/likes/*
+
+Outputs:
+  ApiBaseUrl:
+    Description: Set this value in likes-config.js
+    Value: !Sub https://${LikesApi}.execute-api.${AWS::Region}.${AWS::URLSuffix}
