@@ -3,6 +3,7 @@ body{background:#faf7ef;background-image:radial-gradient(ellipse at 7% 18%,rgba(
 .hero.wrap{width:min(1160px,calc(100% - 64px))}
 .work-section .wrap,.shelf-section .wrap,.elsewhere-section.wrap{width:min(1160px,calc(100% - 64px))}
 .work-section,.shelf-section,.elsewhere-section{position:relative;isolation:isolate;background:transparent}
+.work-section.section{padding-bottom:24px}
 .work-section:before,.shelf-section:before,.elsewhere-section:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.58;background:radial-gradient(ellipse at 12% 32%,rgba(222,174,146,.12),transparent 32%),radial-gradient(ellipse at 85% 63%,rgba(146,181,193,.12),transparent 34%),radial-gradient(ellipse at 54% 95%,rgba(169,185,148,.09),transparent 29%);filter:blur(8px)}
 .hero{position:relative;isolation:isolate;min-height:calc(100vh - 66px);min-height:calc(100svh - 66px);padding-top:80px;padding-bottom:78px;display:grid;grid-template-columns:.82fr 1.18fr;gap:92px;align-items:center}
 .hero:before{content:"";position:absolute;z-index:-1;top:-10px;bottom:-10px;left:calc((100% - 100vw)/2);right:calc((100% - 100vw)/2);background:linear-gradient(115deg,#faf7ef55,#faf7ef22),url("assets/main_bg.png") center/cover no-repeat;filter:blur(3px);opacity:.96}
@@ -57,6 +58,7 @@ body.dark .floating-dragon{opacity:.84}
 .works-list{margin:0}
 .works-item{padding:12px 0}
 .project-row{border-top:1px solid var(--line);padding-top:32px}
+.work-section .project-row{padding-bottom:0}
 .projects-list{border-top:0}
 .projects-list>.project-feature:last-child{border-bottom:0}
 .project-item{display:grid;grid-template-columns:minmax(0,1fr) 52px 92px;gap:12px;align-items:start;padding:14px 0;border-bottom:1px solid var(--line)}
