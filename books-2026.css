@@ -46,6 +46,7 @@
 .recommend-button svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;vertical-align:middle}
 .recommend-button[aria-pressed="true"] svg path{fill:currentColor}
 .recommend-button[aria-pressed="true"]{background:#e7ede5;border-color:#9cac9c;color:#3c6146}
+.recommend-button,.recommend-button[aria-pressed="true"]{color:#111}
 body.dark .back-link,body.dark .reading-heading>p,body.dark .detail-author,body.dark .recommend-count{color:#b4bcb4}
 body.dark .reading-heading h1{color:#aac2d1}
 body.dark .book-dialog{background:#262e29;color:#e6e9e4}

@@ -37,6 +37,7 @@ body.dark .real-cover-button{background:#303832}
 .recommend-button:hover{background:#e9efe5;transform:translateY(-1px)}
 .recommend-button[aria-pressed="true"]{background:#dce8d9;border-color:#a3b89f;color:#36533b}
 .recommend-button[aria-pressed="true"] svg path{fill:currentColor}
+.recommend-button,.recommend-button[aria-pressed="true"]{color:#111}
 .dialog-close{position:absolute;right:15px;top:15px;width:36px;height:36px;border:1px solid #e1e1da;background:#fffdf8;color:#505950;font-size:23px;box-shadow:0 3px 10px #12151212}
 .dialog-close:hover{background:#f1f0e9}
 body.dark .book-dialog{background:#262e29;color:#e6e9e4}

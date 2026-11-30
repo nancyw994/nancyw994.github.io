@@ -28,7 +28,7 @@ function renderRecommendation(id) {
   recommendButton.setAttribute('aria-label', recommended ? 'Unlike this book' : 'Like this book');
   recommendCount.textContent = String(count);
   if (recommendLabel) recommendLabel.textContent = count === 1 ? 'like' : 'likes';
-  if (recommendCountWrap) recommendCountWrap.hidden = count === 0;
+  if (recommendCountWrap) recommendCountWrap.hidden = false;
 }
 
 document.querySelectorAll('[data-book]').forEach((coverButton) => {
