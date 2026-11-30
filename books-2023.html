@@ -14,11 +14,11 @@
 <body data-book-year="2023">
   <header class="site-header">
     <a class="site-brand" href="index.html#home">Nancy Wu</a>
-    <nav aria-label="Main navigation"><a href="index.html#work">Works</a><a href="index.html#projects">Projects</a><a href="index.html#shelf">Booklists</a><a href="index.html#hobby">Hobby</a></nav>
+    <nav aria-label="Main navigation"><a href="index.html#work">Works</a><a href="index.html#projects">Projects</a><a href="index.html#shelf">Bookshelf</a><a href="index.html#hobby">Hobby</a></nav>
     <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch color theme"><span class="theme-toggle-icon" aria-hidden="true"></span></button>
   </header>
   <main class="reading-page">
-    <a class="back-link" href="index.html#shelf">← Booklists</a>
+    <a class="back-link" href="index.html#shelf">← Bookshelf</a>
     <div class="reading-heading"><h1>2023</h1><div class="reading-mascot" role="img" aria-label="Two little companions reading a book"></div></div>
     <div class="book-grid book-grid-2023">
       <article class="book-card"><button class="book-cover real-cover-button" type="button" data-book="zero-to-one"><img src="assets/books/zero-to-one.jpg" alt="Zero to One by Peter Thiel with Blake Masters cover" /></button><p class="card-title">Zero to One</p></article>
@@ -38,10 +38,9 @@
     <div class="detail-cover" id="detail-cover" aria-hidden="true"></div>
     <div class="detail-content">
       <p class="eyebrow">2023 BOOK</p><h2 id="detail-title"></h2><p class="detail-author" id="detail-author"></p>
-      <span class="field-label">Reading status</span>
-      <p class="detail-status" id="reading-status"></p>
-      <span class="field-label">Reading note</span><p class="detail-note" id="reading-note"></p>
-      <div class="detail-footer"><span class="recommend-count"><strong id="recommend-count">0</strong> good</span><button class="recommend-button" id="recommend-button" type="button" aria-label="Recommend this book" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10v12"/><path d="M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H5.13a2 2 0 0 1-1.92-2.56l2.33-8A2 2 0 0 1 7.46 10H10l2-7a3 3 0 0 1 3 2.88Z"/></svg></button></div>
+      <div id="reading-status-field"><span class="field-label">Reading Status</span><p class="detail-status" id="reading-status"></p></div>
+      <span class="field-label">My Thoughts</span><p class="detail-note" id="reading-note"></p>
+      <div class="detail-footer"><span class="recommend-count" id="recommend-count-wrap" hidden><strong id="recommend-count">0</strong> <span id="recommend-label">likes</span></span><button class="recommend-button" id="recommend-button" type="button" aria-label="Like this book" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"/></svg></button></div>
     </div>
   </dialog>
   <script src="books-2023.js"></script><script src="book-details.js"></script>

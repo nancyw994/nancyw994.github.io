@@ -5,9 +5,12 @@ const detailsCover = document.querySelector('#detail-cover');
 const titleField = document.querySelector('#detail-title');
 const authorField = document.querySelector('#detail-author');
 const statusField = document.querySelector('#reading-status');
+const statusGroup = document.querySelector('#reading-status-field');
 const noteField = document.querySelector('#reading-note');
 const recommendButton = document.querySelector('#recommend-button');
 const recommendCount = document.querySelector('#recommend-count');
+const recommendCountWrap = document.querySelector('#recommend-count-wrap');
+const recommendLabel = document.querySelector('#recommend-label');
 let currentBookId = null;
 
 const storageKey = (kind, id) => `nancy-books-${bookYear}-${kind}-${id}`;
@@ -22,8 +25,10 @@ function renderRecommendation(id) {
   const recommended = readStorage(storageKey('recommended', id)) === 'true';
   const count = recommended ? 1 : 0;
   recommendButton.setAttribute('aria-pressed', String(recommended));
-  recommendButton.setAttribute('aria-label', recommended ? 'Remove recommendation' : 'Recommend this book');
+  recommendButton.setAttribute('aria-label', recommended ? 'Unlike this book' : 'Like this book');
   recommendCount.textContent = String(count);
+  if (recommendLabel) recommendLabel.textContent = count === 1 ? 'like' : 'likes';
+  if (recommendCountWrap) recommendCountWrap.hidden = count === 0;
 }
 
 document.querySelectorAll('[data-book]').forEach((coverButton) => {
@@ -55,7 +60,10 @@ document.querySelectorAll('[data-book]').forEach((coverButton) => {
       detailsCover.append(label, coverTitle, coverAuthor);
     }
 
-    statusField.textContent = book.status || 'Not set';
+    const statuses = ['Want to Read', 'Currently Reading', 'Finished'];
+    const status = statuses.includes(book.status) ? book.status : '';
+    statusField.textContent = status;
+    if (statusGroup) statusGroup.hidden = !status;
     noteField.textContent = book.readingNote || '';
     renderRecommendation(currentBookId);
     dialog.showModal();
