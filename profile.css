@@ -65,6 +65,8 @@ body.dark .floating-dragon{opacity:.84}
 .project-item>a:hover{text-decoration:underline}
 .project-feature{display:grid;grid-template-columns:minmax(150px,.36fr) minmax(0,1fr);gap:22px;padding:16px 0 24px;border-bottom:1px solid var(--line)}
 .project-feature h3{margin:0 0 7px;color:#3d6a88;font:600 17px/1.35 "Playfair Display",Georgia,serif;letter-spacing:-.02em}
+.project-feature h3 a{color:inherit;text-decoration:none}
+.project-feature h3 a:hover{color:#24495f}
 .project-feature-content>p{max-width:900px;margin:0 0 14px;color:#4b514d;font-size:14px;line-height:1.6}
 .project-stack{display:block;color:#737b74;font-size:14px;line-height:1.5}
 .project-feature-links{display:flex;flex-wrap:wrap;gap:14px;margin-top:8px}
