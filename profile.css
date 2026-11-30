@@ -70,9 +70,9 @@ body.dark .floating-dragon{opacity:.84}
 .project-stack{color:#737b74;font-size:14px}
 .project-feature-meta>a{color:#3d6a88;font-size:15px;text-decoration:none}
 .project-feature-meta>a:hover{text-decoration:underline}
-.research-card{display:grid;grid-template-columns:minmax(180px,.5fr) minmax(0,1.5fr);gap:24px;align-items:start;padding:22px;border:1px solid #e5e0d5;border-radius:16px;background:radial-gradient(ellipse at 4% 4%,rgba(226,190,163,.12),transparent 40%),radial-gradient(ellipse at 95% 96%,rgba(161,189,177,.12),transparent 42%),#fffefb;box-shadow:0 12px 34px #34382c0c}
-.research-feature{margin-top:24px}
-.research-text-card{display:block;margin-top:24px}
+.research-card{display:grid;grid-template-columns:minmax(180px,.5fr) minmax(0,1.5fr);gap:24px;align-items:start;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none}
+.research-feature{margin:32px 0}
+.research-text-card{display:block;margin:28px 0 38px}
 .research-visual{position:relative;aspect-ratio:960/544;border:1px solid #e6e2d8;border-radius:12px;overflow:hidden;background:#e9eee8}
 .research-video-link{display:block;cursor:pointer}
 .research-video-link:focus-visible{outline:3px solid #8f4b35;outline-offset:3px}
@@ -214,9 +214,7 @@ body.dark .ideas-icon{stroke:#d59d82}
 body.dark .theme-toggle{background:#2c332d;color:#e6e9e4;box-shadow:0 3px 12px #0002}
 body.dark .theme-toggle:hover{background:#374039}
 body.dark .theme-toggle-icon{background:linear-gradient(90deg,transparent 0 50%,currentColor 50% 100%)}
-.research-card{transition:transform .22s ease,box-shadow .22s ease}
-.research-card:hover{transform:translateY(-2px);box-shadow:0 16px 40px #34382c14}
-body.dark .research-card{background:radial-gradient(ellipse at 4% 4%,rgba(183,124,96,.11),transparent 40%),radial-gradient(ellipse at 95% 96%,rgba(94,133,112,.12),transparent 42%),#292f2a;border-color:#424a44}
+body.dark .research-card{background:transparent;border-color:transparent}
 body.dark .research-visual{background:#252b26;border-color:#4b554b}
 body.dark .research-copy h3,body.dark .research-copy p{color:#e6e9e4}
 body.dark .research-copy p.research-subtitle{color:#b6c0b7}
