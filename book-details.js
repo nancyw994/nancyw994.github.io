@@ -6,7 +6,6 @@ const titleField = document.querySelector('#detail-title');
 const authorField = document.querySelector('#detail-author');
 const statusField = document.querySelector('#reading-status');
 const statusGroup = document.querySelector('#reading-status-field');
-const noteField = document.querySelector('#reading-note');
 const recommendButton = document.querySelector('#recommend-button');
 const recommendCount = document.querySelector('#recommend-count');
 const recommendCountWrap = document.querySelector('#recommend-count-wrap');
@@ -123,7 +122,6 @@ document.querySelectorAll('[data-book]').forEach((coverButton) => {
     const status = statuses.includes(book.status) ? book.status : '';
     statusField.textContent = status;
     if (statusGroup) statusGroup.hidden = !status;
-    noteField.textContent = book.readingNote || '';
     recommendation = { liked: false, count: 0, busy: false };
     renderRecommendation();
     dialog.showModal();

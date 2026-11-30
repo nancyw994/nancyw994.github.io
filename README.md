@@ -14,7 +14,7 @@ Live: https://nancyw994.github.io/
 | `script.js` | Homepage interactions, including theme and bookshelf controls |
 | `dragon-scroll.js` | Animated dragon behavior while scrolling |
 | `books-2023.html`–`books-2026.html` | Yearly bookshelf pages and book detail dialogs |
-| `books-2023.js`–`books-2026.js` | Book data, reading status, and personal thoughts for each year |
+| `books-2023.js`–`books-2026.js` | Book data and reading status for each year |
 | `books-2025.css`, `books-2026.css` | Year-specific bookshelf presentation styles |
 | `book-details.js` | Book detail behavior and shared likes interaction |
 | `likes-config.js` | Shared book-likes API configuration |
