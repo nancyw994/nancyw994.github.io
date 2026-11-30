@@ -70,6 +70,7 @@ body.dark .floating-dragon{opacity:.84}
 .project-feature h3 a:hover{color:#693522}
 .project-feature-name .research-status{display:block;width:max-content;margin-top:8px;padding:0;border:0;background:transparent;color:#737b74;font-family:"DM Sans",Arial,sans-serif;font-size:13px;font-weight:400}
 .project-feature-content>p{max-width:1100px;margin:0 0 14px;color:#4b514d;font-size:14px;line-height:1.6}
+.project-feature-content>p.project-award{color:#a1772e;font-size:14px;font-weight:500}
 .project-stack{display:block;color:#737b74;font-size:14px;line-height:1.5}
 .project-feature-links{display:flex;flex-wrap:wrap;gap:14px;margin-top:8px}
 .project-feature-links>a{color:#8f4b35;font-size:15px;text-decoration:none}
