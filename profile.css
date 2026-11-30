@@ -74,7 +74,9 @@ body.dark .floating-dragon{opacity:.84}
 .research-copy h3{margin:0;color:#242824;font:600 clamp(18px,1.8vw,22px)/1.25 "Playfair Display",Georgia,serif;letter-spacing:-.02em}
 .research-status{display:inline-block;padding:3px 10px;border:1px solid #e5e0d5;border-radius:6px;background:#f5f3ed;color:#5d5a51;font-size:13px;font-weight:600;white-space:nowrap}
 .research-copy p{max-width:540px;margin:11px 0 18px;color:#4b514d;font-size:14px;line-height:1.6}
-.research-copy p.research-subtitle{max-width:780px;margin:7px 0 0;color:#68716a;font-size:15px;font-weight:500;line-height:1.5}
+.research-heading-line{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-top:7px}
+.research-heading-line h3{flex:0 0 auto}
+.research-copy p.research-subtitle{max-width:none;margin:0;color:#68716a;font-size:14px;font-weight:500;line-height:1.5}
 .research-text-card .research-copy>p:not(.research-subtitle){max-width:900px}
 .research-text-card .research-meta{margin:12px 0 10px}
 .research-text-card .research-copy>p:not(.research-subtitle){margin-bottom:12px}
