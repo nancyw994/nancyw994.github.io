@@ -3,11 +3,8 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://nancyw994.github.io/</loc>
-    <changefreq>weekly</changefreq>
     <image:image>
       <image:loc>https://nancyw994.github.io/assets/nancy-wu-johns-hopkins-profile.png</image:loc>
-      <image:title>Nancy Wu</image:title>
-      <image:caption>Portrait of Nancy Wu, a computer science and robotics student at Johns Hopkins University</image:caption>
     </image:image>
   </url>
   <url>
