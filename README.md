@@ -18,7 +18,7 @@ Live: https://nancyw994.github.io/
 | `books-2025.css`, `books-2026.css` | Year-specific bookshelf presentation styles |
 | `book-details.js` | Book detail behavior and shared likes interaction |
 | `likes-config.js` | Shared book-likes API configuration |
-| `assets/headshot.png` | Homepage profile photo |
+| `assets/nancy-wu-johns-hopkins-profile.png` | Homepage profile photo |
 | `assets/main_bg.png` | Watercolor homepage background |
 | `assets/books/` | Book cover images used in the bookshelf |
 | `assets/omni-reason-full-demo.mp4` | Omni-Reason research demo video |
