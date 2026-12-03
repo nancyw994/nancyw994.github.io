@@ -229,6 +229,7 @@ body.dark .theme-toggle{background:#2c332d;color:#e6e9e4;box-shadow:0 3px 12px #
 body.dark .theme-toggle:hover{background:#374039}
 body.dark .theme-toggle-icon{background:linear-gradient(90deg,transparent 0 50%,currentColor 50% 100%)}
 body.dark .research-card{background:transparent;border-color:transparent}
+body.dark .research-text-card{border-bottom:1px solid var(--line)}
 body.dark .project-feature-name .research-status{color:#b6bcb6}
 body.dark .project-feature-content>p{color:#c2c9c3}
 body.dark .research-visual{background:#252b26;border-color:#4b554b}
