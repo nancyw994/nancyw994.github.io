@@ -1,4 +1,10 @@
 window.bookData = {
+  'one-two-three-infinity': {
+    title: 'One, Two, Three... Infinity',
+    author: 'George Gamow',
+    status: 'Not set',
+    cover: 'assets/books/one-two-three-infinity.jpg',
+  },
   'short-history': {
     title: 'A Short History of Decay',
     author: 'E. M. Cioran · translated by Richard Howard',
