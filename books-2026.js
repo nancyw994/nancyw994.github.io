@@ -1,4 +1,10 @@
 window.bookData = {
+  'nonviolent-communication': {
+    title: 'Nonviolent Communication: A Language of Life',
+    author: 'Marshall B. Rosenberg',
+    status: 'Not set',
+    cover: 'assets/books/nonviolent-communication.jpg',
+  },
   binance: {
     title: 'Freedom of Money',
     author: 'Changpeng Zhao (CZ)',
