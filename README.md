@@ -27,13 +27,3 @@ Personal website for Nancy Wu, a Computer Science and Robotics student at Johns 
 | `assets/` | Images, book covers, illustrations, and video |
 | `robots.txt`, `sitemap.xml` | Search crawler guidance and sitemap |
 | `backend/` | Infrastructure and setup notes for shared book likes |
-
-## Run locally
-
-From the repository root, start a local server:
-
-```sh
-python3 -m http.server 8000
-```
-
-Open [localhost:8000](http://localhost:8000). No frontend build step or package installation is required.
