@@ -2,7 +2,7 @@
 
 Personal website for Nancy Wu, a Computer Science and Robotics student at Johns Hopkins University.
 
-[![Watercolor illustration of the Golden Gate Bridge from Nancy Wu's website](assets/main_bg.png)](https://nancyw994.github.io/)
+[![Preview of Nancy Wu's personal website](assets/website-preview.png)](https://nancyw994.github.io/)
 
 **[Visit the website →](https://nancyw994.github.io/)**
 
