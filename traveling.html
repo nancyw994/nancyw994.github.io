@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="An interactive globe of places and travels." />
+  <title>Traveling — Nancy Wu</title>
+  <link rel="icon" href="/assets/favicon-watercolor.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" /><link rel="stylesheet" href="profile.css" /><link rel="stylesheet" href="traveling.css" />
+</head>
+<body class="travel-page">
+  <header class="site-header">
+    <a class="site-brand" href="index.html#home">Nancy Wu</a>
+    <nav aria-label="Main navigation"><a href="index.html#work">Works</a><a href="index.html#projects">Projects</a><a href="index.html#shelf">Bookshelf</a><a href="index.html#hobby">Hobby</a></nav>
+    <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch color theme"><span class="theme-toggle-icon" aria-hidden="true"></span></button>
+  </header>
+  <main class="travel-wrap">
+    <a class="travel-back" href="index.html#hobby">← Back to Hobby</a>
+    <h1>Traveling</h1>
+    <div class="travel-layout" id="travel-layout">
+      <div class="globe-stage">
+        <svg id="travel-globe" viewBox="0 0 700 700" role="img" aria-label="A rotating globe. Drag to explore or use the arrow keys to rotate, then press Enter to select the country at the center." tabindex="0"></svg>
+        <p id="country-name" class="country-name" aria-live="polite"></p>
+      </div>
+      <aside class="country-panel" id="country-panel" aria-live="polite" hidden></aside>
+    </div>
+    <p id="globe-error" class="globe-error" hidden>Unable to load the globe. Please refresh the page.</p>
+  </main>
+  <script src="assets/d3.min.js"></script><script src="assets/topojson-client.min.js"></script><script src="script.js"></script><script src="traveling.js"></script>
+</body>
+</html>
