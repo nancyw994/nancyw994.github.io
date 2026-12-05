@@ -1,0 +1,1480 @@
+{
+  "sources": [
+    "https://github.com/kirkwood-justin/park-atlas-data",
+    "https://www.nps.gov/chir/faqs.htm"
+  ],
+  "parks": [
+    {
+      "id": "acad",
+      "name": "Acadia National Park",
+      "state": "ME",
+      "latitude": 44.409286,
+      "longitude": -68.247501,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/acad.jpg",
+          "alt": "Acadia National Park landscape",
+          "kind": "reference",
+          "credit": "Plh1234us",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Acadia_National_Park_02.JPG"
+        }
+      ],
+      "summary": "Acadia National Park protects the natural beauty of the highest rocky headlands along the Atlantic coastline of the United States, an abundance of habitats, and a rich cultural heritage.",
+      "summarySource": "https://www.nps.gov/acad/index.htm"
+    },
+    {
+      "id": "arch",
+      "name": "Arches National Park",
+      "state": "UT",
+      "latitude": 38.72261844,
+      "longitude": -109.5863666,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/arch.jpg",
+          "alt": "Arches National Park landscape",
+          "kind": "reference",
+          "credit": "Palacemusic",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Delicate_arch_sunset.jpg"
+        }
+      ],
+      "summary": "A desert landscape in Utah known for more than 2,000 natural sandstone arches.",
+      "summarySource": "https://www.nps.gov/arch/index.htm"
+    },
+    {
+      "id": "badl",
+      "name": "Badlands National Park",
+      "state": "SD",
+      "latitude": 43.68584846,
+      "longitude": -102.482942,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/badl.jpg",
+          "alt": "Badlands National Park landscape",
+          "kind": "reference",
+          "credit": "Martin Kraft",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:MK00609_Badlands.jpg"
+        }
+      ],
+      "summary": "A South Dakota landscape of eroded buttes, pinnacles, mixed-grass prairie, and fossil beds.",
+      "summarySource": "https://www.nps.gov/badl/index.htm"
+    },
+    {
+      "id": "bibe",
+      "name": "Big Bend National Park",
+      "state": "TX",
+      "latitude": 29.29817767,
+      "longitude": -103.2297897,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/bibe.jpg",
+          "alt": "Big Bend National Park landscape",
+          "kind": "reference",
+          "credit": "Michael from Minnesota (@Michael)",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Canyon,_Rio_Grande,_Texas.jpeg"
+        }
+      ],
+      "summary": "There is a place in Far West Texas where night skies are dark as coal and rivers carve temple-like canyons in ancient limestone.",
+      "summarySource": "https://www.nps.gov/bibe/index.htm"
+    },
+    {
+      "id": "bisc",
+      "name": "Biscayne National Park",
+      "state": "FL",
+      "latitude": 25.490587,
+      "longitude": -80.21023851,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/bisc.jpg",
+          "alt": "Biscayne National Park landscape",
+          "kind": "reference",
+          "credit": "Catholic 85 at English Wikipedia",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Biscayne.JPG"
+        }
+      ],
+      "summary": "Within sight of Miami, yet worlds away, Biscayne protects a rare combination of aquamarine waters, emerald islands, and fish-bejeweled coral reefs.",
+      "summarySource": "https://www.nps.gov/bisc/index.htm"
+    },
+    {
+      "id": "blca",
+      "name": "Black Canyon Of The Gunnison National Park",
+      "state": "CO",
+      "latitude": 38.57779869,
+      "longitude": -107.7242756,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/blca.jpg",
+          "alt": "Black Canyon Of The Gunnison National Park landscape",
+          "kind": "reference",
+          "credit": "Terry Foote",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Black_Canyon_and_Gunnison_River_2008.jpg"
+        }
+      ],
+      "summary": "A steep, narrow Colorado canyon carved by the Gunnison River through ancient rock.",
+      "summarySource": "https://www.nps.gov/blca/index.htm"
+    },
+    {
+      "id": "brca",
+      "name": "Bryce Canyon National Park",
+      "state": "UT",
+      "latitude": 37.58399144,
+      "longitude": -112.1826689,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/brca.jpg",
+          "alt": "Bryce Canyon National Park landscape",
+          "kind": "reference",
+          "credit": "King of Hearts",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Inspiration_Point_Bryce_Canyon_November_2018_panorama.jpg"
+        }
+      ],
+      "summary": "Hoodoos (irregular columns of rock) exist on every continent, but here is the largest concentration found anywhere on Earth.",
+      "summarySource": "https://www.nps.gov/brca/index.htm"
+    },
+    {
+      "id": "cany",
+      "name": "Canyonlands National Park",
+      "state": "UT",
+      "latitude": 38.24555783,
+      "longitude": -109.8801624,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/cany.jpg",
+          "alt": "Canyonlands National Park landscape",
+          "kind": "reference",
+          "credit": "au_ears",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Green_River_Overlook_Ekker_Butte.jpg"
+        }
+      ],
+      "summary": "Canyonlands is a wilderness of canyons, buttes, and spires carved by the Colorado River and Green River.",
+      "summarySource": "https://www.nps.gov/cany/index.htm"
+    },
+    {
+      "id": "care",
+      "name": "Capitol Reef National Park",
+      "state": "UT",
+      "latitude": 38.2821653131,
+      "longitude": -111.247048378,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/care.jpg",
+          "alt": "Capitol Reef National Park landscape",
+          "kind": "reference",
+          "credit": "Wolfgang Staudt",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Capitol_Reef_National_Park.jpg"
+        }
+      ],
+      "summary": "Located in south-central Utah in the heart of red rock country, Capitol Reef National Park is a hidden treasure filled with cliffs, canyons, domes, and bridges in the Waterpocket Fold, a geologic monocline (a wrinkle on the earth) extending almost 100 miles.",
+      "summarySource": "https://www.nps.gov/care/index.htm"
+    },
+    {
+      "id": "cave",
+      "name": "Carlsbad Caverns National Park",
+      "state": "NM",
+      "latitude": 32.14089463,
+      "longitude": -104.5529688,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/cave.jpg",
+          "alt": "Carlsbad Caverns National Park landscape",
+          "kind": "reference",
+          "credit": "Eric Guinther, User:Marshman",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Carlsbad_Interior_Formations.jpg"
+        }
+      ],
+      "summary": "A New Mexico park protecting desert canyons and a vast underground network of limestone caves.",
+      "summarySource": "https://www.nps.gov/cave/index.htm"
+    },
+    {
+      "id": "chis",
+      "name": "Channel Islands National Park",
+      "state": "CA",
+      "latitude": 33.98680093,
+      "longitude": -119.9112735,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/chis.jpg",
+          "alt": "Channel Islands National Park landscape",
+          "kind": "reference",
+          "credit": "Copernicus Sentinel-2, ESA",
+          "license": "CC BY-SA 3.0 igo",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/",
+          "source": "https://commons.wikimedia.org/wiki/File:Channel_Islands_National_Park_by_Sentinel-2.jpg"
+        }
+      ],
+      "summary": "Channel Islands National Park encompasses five remarkable islands and their ocean environment, preserving and protecting a wealth of natural and cultural resources.",
+      "summarySource": "https://www.nps.gov/chis/index.htm"
+    },
+    {
+      "id": "chir",
+      "name": "Chiricahua National Park",
+      "state": "AZ",
+      "latitude": 32.01214618,
+      "longitude": -109.341607,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/chir.jpg",
+          "alt": "Chiricahua National Park landscape",
+          "kind": "reference",
+          "credit": "Pretzelpaws",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Chiricahua_balanced_rock.jpg"
+        }
+      ],
+      "summary": "Chiricahua National Park preserves towering rhyolite pinnacles, balanced rocks, and mountain landscapes shaped by volcanic forces in southeastern Arizona.",
+      "summarySource": "https://www.nps.gov/chir/index.htm"
+    },
+    {
+      "id": "cong",
+      "name": "Congaree National Park",
+      "state": "SC",
+      "latitude": 33.79187523,
+      "longitude": -80.74867805,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/cong.jpg",
+          "alt": "Congaree National Park landscape",
+          "kind": "reference",
+          "credit": "Brian W. Schaller",
+          "license": "FAL",
+          "licenseUrl": "https://artlibre.org/licence/lal/en/",
+          "source": "https://commons.wikimedia.org/wiki/File:A548,_Congaree_National_Park,_South_Carolina,_USA,_2012.jpg"
+        }
+      ],
+      "summary": "Astonishing biodiversity exists in Congaree National Park, the largest intact expanse of old growth bottomland hardwood forest remaining in the southeastern United States.",
+      "summarySource": "https://www.nps.gov/cong/index.htm"
+    },
+    {
+      "id": "crla",
+      "name": "Crater Lake National Park",
+      "state": "OR",
+      "latitude": 42.94065854,
+      "longitude": -122.1338414,
+      "visited": true,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/crla.jpg",
+          "alt": "Crater Lake National Park landscape",
+          "kind": "reference",
+          "credit": "Athleticamps\n\nderivative work: User:Maps and stuff (cropped to 2.5:1 ratio, eliminating sign and stone structure on right while centering on lake; increased brightness in dark areas; saved as a high quality JPG)",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Above_Crater_Lake_(cropped).jpg"
+        }
+      ],
+      "summary": "A deep blue lake in an Oregon volcanic caldera, formed after the collapse of Mount Mazama.",
+      "summarySource": "https://www.nps.gov/crla/index.htm"
+    },
+    {
+      "id": "cuva",
+      "name": "Cuyahoga Valley National Park",
+      "state": "OH",
+      "latitude": 41.26093905,
+      "longitude": -81.57116722,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/cuva.jpg",
+          "alt": "Cuyahoga Valley National Park landscape",
+          "kind": "reference",
+          "credit": "Niagara66",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Cuyahoga_Valley_National_Park_20.jpg"
+        }
+      ],
+      "summary": "A wooded Ohio river valley of waterfalls, wetlands, and trails between Cleveland and Akron.",
+      "summarySource": "https://www.nps.gov/cuva/index.htm"
+    },
+    {
+      "id": "deva",
+      "name": "Death Valley National Park",
+      "state": "CA|NV",
+      "latitude": 36.48753731,
+      "longitude": -117.134395,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/deva.jpg",
+          "alt": "Death Valley National Park landscape",
+          "kind": "reference",
+          "credit": "Brocken Inaglory",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Mesquite_Sand_Dunes_in_Death_Valley.jpg"
+        }
+      ],
+      "summary": "In this below-sea-level basin, steady drought and record summer heat make Death Valley a land of extremes.",
+      "summarySource": "https://www.nps.gov/deva/index.htm"
+    },
+    {
+      "id": "dena",
+      "name": "Denali National Park & Preserve",
+      "state": "AK",
+      "latitude": 63.29777484,
+      "longitude": -151.0526568,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/dena.jpg",
+          "alt": "Denali National Park & Preserve landscape",
+          "kind": "reference",
+          "credit": "Denali National Park and Preserve",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Every_Road-_Denali_(7945497984).jpg"
+        }
+      ],
+      "summary": "Denali is six million acres of wild land, bisected by one ribbon of road.",
+      "summarySource": "https://www.nps.gov/dena/index.htm"
+    },
+    {
+      "id": "drto",
+      "name": "Dry Tortugas National Park",
+      "state": "FL",
+      "latitude": 24.628741,
+      "longitude": -82.87319,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/drto.jpg",
+          "alt": "Dry Tortugas National Park landscape",
+          "kind": "reference",
+          "credit": "U.S. National Park Service",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Fort-Jefferson_Dry-Tortugas.jpg"
+        }
+      ],
+      "summary": "A remote island park west of Key West, known for Fort Jefferson, coral reefs, and marine life.",
+      "summarySource": "https://www.nps.gov/drto/index.htm"
+    },
+    {
+      "id": "ever",
+      "name": "Everglades National Park",
+      "state": "FL",
+      "latitude": 25.37294225,
+      "longitude": -80.88200301,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/ever.jpg",
+          "alt": "Everglades National Park landscape",
+          "kind": "reference",
+          "credit": "Everglades NPS from Homestead, Florida, United States",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Sunset_over_the_River_of_Grass,_NPSphoto,_G.Gardner_(9255157507).jpg"
+        }
+      ],
+      "summary": "Established in 1947 as the first national park created for its biodiversity, Everglades National Park protects 1.5 million acres of wetland, forest, and marine habitats and the native plants and animals that call it home.",
+      "summarySource": "https://www.nps.gov/ever/index.htm"
+    },
+    {
+      "id": "gaar",
+      "name": "Gates Of The Arctic National Park & Preserve",
+      "state": "AK",
+      "latitude": 67.75961636,
+      "longitude": -153.2917758,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/gaar.jpg",
+          "alt": "Gates Of The Arctic National Park & Preserve landscape",
+          "kind": "reference",
+          "credit": "Sean Tevebaugh, National Park Service",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Remote_river_in_Gates_of_the_Arctic_(16524035298).jpg"
+        }
+      ],
+      "summary": "A remote wilderness of mountains, rivers, and tundra in Alaska’s Brooks Range.",
+      "summarySource": "https://www.nps.gov/gaar/index.htm"
+    },
+    {
+      "id": "jeff",
+      "name": "Gateway Arch National Park",
+      "state": "MO",
+      "latitude": 38.6258069,
+      "longitude": -90.1892508,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/jeff.jpg",
+          "alt": "Gateway Arch National Park landscape",
+          "kind": "reference",
+          "credit": "Lewis Hulbert",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Gateway_Arch,_St._Louis.jpg"
+        }
+      ],
+      "summary": "A St. Louis park centered on the Gateway Arch and the history of America’s westward expansion.",
+      "summarySource": "https://www.nps.gov/jeff/index.htm"
+    },
+    {
+      "id": "glba",
+      "name": "Glacier Bay National Park & Preserve",
+      "state": "AK",
+      "latitude": 58.80086718,
+      "longitude": -136.8407579,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/glba.jpg",
+          "alt": "Glacier Bay National Park & Preserve landscape",
+          "kind": "reference",
+          "credit": "Brian W. Schaller",
+          "license": "FAL",
+          "licenseUrl": "https://artlibre.org/licence/lal/en/",
+          "source": "https://commons.wikimedia.org/wiki/File:A045,_Glacier_Bay_National_Park,_Alaska,_USA,_Johns_Hopkins_Glacier,_2002.jpg"
+        }
+      ],
+      "summary": "Covering 3.3 million acres of rugged mountains, dynamic glaciers, temperate rainforest, wild coastlines and deep sheltered fjords, Glacier Bay National Park and Preserve is known as Homeland to the Huna and Yakutat Lingít, and is a highlight of Alaska's Inside Passage.",
+      "summarySource": "https://www.nps.gov/glba/index.htm"
+    },
+    {
+      "id": "glac",
+      "name": "Glacier National Park",
+      "state": "MT",
+      "latitude": 48.68414678,
+      "longitude": -113.8009306,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/glac.jpg",
+          "alt": "Glacier National Park landscape",
+          "kind": "reference",
+          "credit": "Robert M. Russell",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Mountain_Goat_at_Hidden_Lake.jpg"
+        }
+      ],
+      "summary": "A showcase of melting glaciers, alpine meadows, carved valleys, and spectacular lakes.",
+      "summarySource": "https://www.nps.gov/glac/index.htm"
+    },
+    {
+      "id": "grca",
+      "name": "Grand Canyon National Park",
+      "state": "AZ",
+      "latitude": 36.0001165336,
+      "longitude": -112.121516363,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/grca.jpg",
+          "alt": "Grand Canyon National Park landscape",
+          "kind": "reference",
+          "credit": "Murray Foubister",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Dawn_on_the_S_rim_of_the_Grand_Canyon_(8645178272).jpg"
+        }
+      ],
+      "summary": "Entirely within the state of Arizona, the park encompasses 278 miles (447 km) of the Colorado River and adjacent uplands.",
+      "summarySource": "https://www.nps.gov/grca/index.htm"
+    },
+    {
+      "id": "grte",
+      "name": "Grand Teton National Park",
+      "state": "WY",
+      "latitude": 43.81853565,
+      "longitude": -110.7054666,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/grte.jpg",
+          "alt": "Grand Teton National Park landscape",
+          "kind": "reference",
+          "credit": "Jon Sullivan, PD Photo.",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Barns_grand_tetons.jpg"
+        }
+      ],
+      "summary": "Soaring over a landscape rich with wildlife, pristine lakes, and majestic alpine vistas, the Teton Range stands as a testament to generations of stewards.",
+      "summarySource": "https://www.nps.gov/grte/index.htm"
+    },
+    {
+      "id": "grba",
+      "name": "Great Basin National Park",
+      "state": "NV",
+      "latitude": 38.94617378,
+      "longitude": -114.2579782,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/grba.jpg",
+          "alt": "Great Basin National Park landscape",
+          "kind": "reference",
+          "credit": "James R Bouldin (talk · contribs)",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Prometheus_Wheeler.jpg"
+        }
+      ],
+      "summary": "From the 13,063-foot summit of Wheeler Peak to the sagebrush-covered foothills, Great Basin National Park hosts a sample of the incredible diversity of the larger Great Basin region.",
+      "summarySource": "https://www.nps.gov/grba/index.htm"
+    },
+    {
+      "id": "grsa",
+      "name": "Great Sand Dunes National Park & Preserve",
+      "state": "CO",
+      "latitude": 37.79256812,
+      "longitude": -105.5919572,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/grsa.jpg",
+          "alt": "Great Sand Dunes National Park & Preserve landscape",
+          "kind": "reference",
+          "credit": "Lionello DelPiccolo liodp",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Great_Sand_Dunes_National_Park_and_Preserve,_United_States_(Unsplash).jpg"
+        }
+      ],
+      "summary": "The tallest dunes in North America are the centerpiece in a diverse landscape of grasslands, wetlands, forests, alpine lakes, and tundra.",
+      "summarySource": "https://www.nps.gov/grsa/index.htm"
+    },
+    {
+      "id": "grsm",
+      "name": "Great Smoky Mountains National Park",
+      "state": "NC|TN",
+      "latitude": 35.60116374,
+      "longitude": -83.50818326,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/grsm.jpg",
+          "alt": "Great Smoky Mountains National Park landscape",
+          "kind": "reference",
+          "credit": "AppalachianCentrist",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:View_atop_Cliff_Tops_on_Mount_LeConte,_GSMNP,_TN.jpg"
+        }
+      ],
+      "summary": "Ridge upon ridge of forest straddles the border between North Carolina and Tennessee in Great Smoky Mountains National Park.",
+      "summarySource": "https://www.nps.gov/grsm/index.htm"
+    },
+    {
+      "id": "gumo",
+      "name": "Guadalupe Mountains National Park",
+      "state": "TX",
+      "latitude": 31.92304462,
+      "longitude": -104.885527,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/gumo.jpg",
+          "alt": "Guadalupe Mountains National Park landscape",
+          "kind": "reference",
+          "credit": "CarlCarlsonIV",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Guadalupe_Peak_from_Hunter_Peak.jpg"
+        }
+      ],
+      "summary": "A West Texas park of desert, canyons, fossil reefs, and the state’s highest peak.",
+      "summarySource": "https://www.nps.gov/gumo/index.htm"
+    },
+    {
+      "id": "hale",
+      "name": "Haleakalā National Park",
+      "state": "HI",
+      "latitude": 20.70693015,
+      "longitude": -156.1591775,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/hale.jpg",
+          "alt": "Haleakalā National Park landscape",
+          "kind": "reference",
+          "credit": "Niagara66",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Haleakala_National_Park_02.jpg"
+        }
+      ],
+      "summary": "A Maui park protecting the summit of Haleakalā and lush coastal valleys.",
+      "summarySource": "https://www.nps.gov/hale/index.htm"
+    },
+    {
+      "id": "havo",
+      "name": "Hawaiʻi Volcanoes National Park",
+      "state": "HI",
+      "latitude": 19.3355036,
+      "longitude": -155.4700257,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/havo.jpg",
+          "alt": "Hawaiʻi Volcanoes National Park landscape",
+          "kind": "reference",
+          "credit": "Brocken Inaglory",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:P%C4%81hoehoe_and_Aa_flows_at_Hawaii.jpg"
+        }
+      ],
+      "summary": "A Hawaiʻi Island park shaped by active volcanoes, lava flows, rainforest, and native ecosystems.",
+      "summarySource": "https://www.nps.gov/havo/index.htm"
+    },
+    {
+      "id": "hosp",
+      "name": "Hot Springs National Park",
+      "state": "AR",
+      "latitude": 34.52414366,
+      "longitude": -93.06332936,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/hosp.jpg",
+          "alt": "Hot Springs National Park landscape",
+          "kind": "reference",
+          "credit": "Brandonrush",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Hot_Springs_National_Park_007.jpg"
+        }
+      ],
+      "summary": "An Arkansas park preserving thermal springs, forested hills, and historic bathhouses.",
+      "summarySource": "https://www.nps.gov/hosp/index.htm"
+    },
+    {
+      "id": "indu",
+      "name": "Indiana Dunes National Park",
+      "state": "IN",
+      "latitude": 41.63765525,
+      "longitude": -87.09647445,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/indu.jpg",
+          "alt": "Indiana Dunes National Park landscape",
+          "kind": "reference",
+          "credit": "Diego Delso",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Indiana_Dunes_National_Lakeshore,_Michigan_City,_Indiana,_Estados_Unidos,_2012-10-20,_DD_03.jpg"
+        }
+      ],
+      "summary": "A Lake Michigan shoreline of dunes, beaches, wetlands, and diverse plant communities.",
+      "summarySource": "https://www.nps.gov/indu/index.htm"
+    },
+    {
+      "id": "isro",
+      "name": "Isle Royale National Park",
+      "state": "MI",
+      "latitude": 48.01145819,
+      "longitude": -88.82780657,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/isro.jpg",
+          "alt": "Isle Royale National Park landscape",
+          "kind": "reference",
+          "credit": "William Wadas",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Edisen_Fishery_at_IRNP.jpg"
+        }
+      ],
+      "summary": "A remote Lake Superior archipelago known for forests, freshwater shores, wolves, and moose.",
+      "summarySource": "https://www.nps.gov/isro/index.htm"
+    },
+    {
+      "id": "jotr",
+      "name": "Joshua Tree National Park",
+      "state": "CA",
+      "latitude": 33.91418525,
+      "longitude": -115.8398125,
+      "visited": true,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/jotr.jpg",
+          "alt": "Joshua Tree National Park landscape",
+          "kind": "reference",
+          "credit": "Jarek Tuszyński",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Joshua_Tree_-_Cyclops_%2B_Potato_Head_-_Sunrise.jpg"
+        }
+      ],
+      "summary": "Two distinct desert ecosystems, the Mojave and the Colorado, come together in Joshua Tree National Park.",
+      "summarySource": "https://www.nps.gov/jotr/index.htm"
+    },
+    {
+      "id": "katm",
+      "name": "Katmai National Park & Preserve",
+      "state": "AK",
+      "latitude": 58.62235668,
+      "longitude": -155.0126574,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/katm.jpg",
+          "alt": "Katmai National Park & Preserve landscape",
+          "kind": "reference",
+          "credit": "Captain Budd Christman, NOAA Corps",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Katmai_Crater_1980.jpg"
+        }
+      ],
+      "summary": "An Alaskan wilderness known for volcanoes, salmon runs, and brown bears at Brooks Falls.",
+      "summarySource": "https://www.nps.gov/katm/index.htm"
+    },
+    {
+      "id": "kefj",
+      "name": "Kenai Fjords National Park",
+      "state": "AK",
+      "latitude": 59.81804414,
+      "longitude": -150.106502,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/kefj.jpg",
+          "alt": "Kenai Fjords National Park landscape",
+          "kind": "reference",
+          "credit": "NPS",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Kenai_Fjords_coast.jpg"
+        }
+      ],
+      "summary": "A coastal Alaskan park of glaciers, fjords, and wildlife extending from the Harding Icefield.",
+      "summarySource": "https://www.nps.gov/kefj/index.htm"
+    },
+    {
+      "id": "kings-canyon",
+      "name": "Kings Canyon National Park",
+      "state": "CA",
+      "latitude": 36.8879,
+      "longitude": -118.5551,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/kings-canyon.jpg",
+          "alt": "Kings Canyon National Park landscape",
+          "kind": "reference",
+          "credit": "Crd637",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:KingsCanyonNP.JPG"
+        }
+      ],
+      "summary": "Huge mountains, rugged foothills, deep canyons, vast caverns, and the world’s largest trees exemplify the diversity of landscapes, life, and beauty here.",
+      "summarySource": "https://www.nps.gov/seki/index.htm"
+    },
+    {
+      "id": "kova",
+      "name": "Kobuk Valley National Park",
+      "state": "AK",
+      "latitude": 67.35631336,
+      "longitude": -159.2002293,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/kova.jpg",
+          "alt": "Kobuk Valley National Park landscape",
+          "kind": "reference",
+          "credit": "16Terezka",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Kobuk_Bendlova_235.jpg"
+        }
+      ],
+      "summary": "Caribou, sand dunes, the Kobuk River, Onion Portage - just some of the facets of Kobuk Valley National Park.",
+      "summarySource": "https://www.nps.gov/kova/index.htm"
+    },
+    {
+      "id": "lacl",
+      "name": "Lake Clark National Park & Preserve",
+      "state": "AK",
+      "latitude": 60.57405857,
+      "longitude": -153.55535,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/lacl.jpg",
+          "alt": "Lake Clark National Park & Preserve landscape",
+          "kind": "reference",
+          "credit": "See image source",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Lake_Clark_National_Park.jpg"
+        }
+      ],
+      "summary": "An Alaskan wilderness of mountains, volcanoes, lakes, and salmon-rich rivers.",
+      "summarySource": "https://www.nps.gov/lacl/index.htm"
+    },
+    {
+      "id": "lavo",
+      "name": "Lassen Volcanic National Park",
+      "state": "CA",
+      "latitude": 40.49354575,
+      "longitude": -121.4075993,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/lavo.jpg",
+          "alt": "Lassen Volcanic National Park landscape",
+          "kind": "reference",
+          "credit": "NPS Photo",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Lassen_Peak_and_Lake_Helen.jpg"
+        }
+      ],
+      "summary": "Lassen Volcanic National Park is home to steaming fumaroles, meadows freckled with wildflowers, clear mountain lakes, and numerous volcanoes.",
+      "summarySource": "https://www.nps.gov/lavo/index.htm"
+    },
+    {
+      "id": "maca",
+      "name": "Mammoth Cave National Park",
+      "state": "KY",
+      "latitude": 37.19760458,
+      "longitude": -86.13090198,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/maca.jpg",
+          "alt": "Mammoth Cave National Park landscape",
+          "kind": "reference",
+          "credit": "Willis Thomas Lee",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Mammoth_Cave_Rotunda_(USGS_Lwt02830).jpg"
+        }
+      ],
+      "summary": "Rolling hills, deep river valleys, and the world's longest known cave system.",
+      "summarySource": "https://www.nps.gov/maca/index.htm"
+    },
+    {
+      "id": "meve",
+      "name": "Mesa Verde National Park",
+      "state": "CO",
+      "latitude": 37.23908345,
+      "longitude": -108.4624032,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/meve.jpg",
+          "alt": "Mesa Verde National Park landscape",
+          "kind": "reference",
+          "credit": "Tobi 87",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Cliff_Palace-Colorado-Mesa_Verde_NP.jpg"
+        }
+      ],
+      "summary": "For over 700 years, the Ancestral Pueblo people built thriving communities on the mesas and in the cliffs of Mesa Verde.",
+      "summarySource": "https://www.nps.gov/meve/index.htm"
+    },
+    {
+      "id": "mora",
+      "name": "Mount Rainier National Park",
+      "state": "WA",
+      "latitude": 46.86075416,
+      "longitude": -121.7043885,
+      "visited": true,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/mora.jpg",
+          "alt": "Mount Rainier National Park landscape",
+          "kind": "reference",
+          "credit": "Samuel Kerr",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Mount_Rainier_from_above_Myrtle_Falls_in_August.JPG"
+        }
+      ],
+      "summary": "Ascending to 14,410 feet above sea level, Mount Rainier stands as an icon in the Washington landscape.",
+      "summarySource": "https://www.nps.gov/mora/index.htm"
+    },
+    {
+      "id": "npsa",
+      "name": "National Park of American Samoa",
+      "state": "AS",
+      "latitude": -14.22865935,
+      "longitude": -169.8503777,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/npsa.jpg",
+          "alt": "National Park of American Samoa landscape",
+          "kind": "reference",
+          "credit": "Tavita Togia, National Park Service",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Pola_Islands_Tutuila_NPS.jpg"
+        }
+      ],
+      "summary": "The National Park of American Samoa invites you to discover the vibrant culture and stunning landscapes of the South Pacific.",
+      "summarySource": "https://www.nps.gov/npsa/index.htm"
+    },
+    {
+      "id": "neri",
+      "name": "New River Gorge National Park & Preserve",
+      "state": "WV",
+      "latitude": 37.86878554,
+      "longitude": -80.99956002,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/neri.jpg",
+          "alt": "New River Gorge National Park & Preserve landscape",
+          "kind": "reference",
+          "credit": "Aparkswv",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Grandview_Overlook,_New_River.jpg"
+        }
+      ],
+      "summary": "A rugged, whitewater river flowing northward through deep canyons, the New River is among the oldest rivers on the continent.",
+      "summarySource": "https://www.nps.gov/neri/index.htm"
+    },
+    {
+      "id": "noca",
+      "name": "North Cascades National Park",
+      "state": "WA",
+      "latitude": 48.71171756,
+      "longitude": -121.2069423,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/noca.jpg",
+          "alt": "North Cascades National Park landscape",
+          "kind": "reference",
+          "credit": "National Park Service/Deby Dixon",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Cascade_Pass_and_Pelton_Basin.jpg"
+        }
+      ],
+      "summary": "A rugged Washington landscape of alpine peaks, glaciers, forests, and lakes.",
+      "summarySource": "https://www.nps.gov/noca/index.htm"
+    },
+    {
+      "id": "olym",
+      "name": "Olympic National Park",
+      "state": "WA",
+      "latitude": 47.80392754,
+      "longitude": -123.6663848,
+      "visited": true,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/olym.jpg",
+          "alt": "Olympic National Park landscape",
+          "kind": "reference",
+          "credit": "Adbar",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Cedar_Creek_Abbey_Island_Ruby_Beach.jpg"
+        }
+      ],
+      "summary": "A Washington park encompassing glacier-capped mountains, temperate rainforest, and Pacific coastline.",
+      "summarySource": "https://www.nps.gov/olym/index.htm"
+    },
+    {
+      "id": "pefo",
+      "name": "Petrified Forest National Park",
+      "state": "AZ",
+      "latitude": 34.98387664,
+      "longitude": -109.7877678,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/pefo.jpg",
+          "alt": "Petrified Forest National Park landscape",
+          "kind": "reference",
+          "credit": "Jeffhollett",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Jasper_Forest_at_Petrified_Forest_NP_in_AZ_12.jpg"
+        }
+      ],
+      "summary": "An Arizona landscape of colorful badlands and fossilized wood from ancient forests.",
+      "summarySource": "https://www.nps.gov/pefo/index.htm"
+    },
+    {
+      "id": "pinn",
+      "name": "Pinnacles National Park",
+      "state": "CA",
+      "latitude": 36.49029208,
+      "longitude": -121.1813607,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/pinn.jpg",
+          "alt": "Pinnacles National Park landscape",
+          "kind": "reference",
+          "credit": "Brocken Inaglory",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Rock_formations_at_Pinnacles_National_Park.jpg"
+        }
+      ],
+      "summary": "Around 23 million years ago, a series of volcanic eruptions shaped the landscape that is now Pinnacles National Park.",
+      "summarySource": "https://www.nps.gov/pinn/index.htm"
+    },
+    {
+      "id": "redw",
+      "name": "Redwood National and State Parks",
+      "state": "CA",
+      "latitude": 41.3,
+      "longitude": -124.0,
+      "visited": true,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/redw.jpg",
+          "alt": "Redwood National and State Parks landscape",
+          "kind": "reference",
+          "credit": "Michael Schweppe",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Redwood_National_Park,_fog_in_the_forest.jpg"
+        }
+      ],
+      "summary": "Renowned for the world’s tallest trees, Redwood’s landscapes span from open prairies and oak woodlands to pristine rivers and untamed coastline.",
+      "summarySource": "https://www.nps.gov/redw/index.htm"
+    },
+    {
+      "id": "romo",
+      "name": "Rocky Mountain National Park",
+      "state": "CO",
+      "latitude": 40.3556924,
+      "longitude": -105.6972879,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/romo.jpg",
+          "alt": "Rocky Mountain National Park landscape",
+          "kind": "reference",
+          "credit": "Daniel Mayer (Mav)",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Rocky_Mountain_National_Park_in_September_2011_-_Glacier_Gorge_from_Bear_Lake.JPG"
+        }
+      ],
+      "summary": "Located in northern Colorado, visitors to Rocky Mountain National Park can explore over 415 square miles (265,807 acres) within the Southern Rocky Mountains.",
+      "summarySource": "https://www.nps.gov/romo/index.htm"
+    },
+    {
+      "id": "sagu",
+      "name": "Saguaro National Park",
+      "state": "AZ",
+      "latitude": 32.20909636,
+      "longitude": -110.7574974,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/sagu.jpg",
+          "alt": "Saguaro National Park landscape",
+          "kind": "reference",
+          "credit": "Saguaro Pictures",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Saguaro_Sunset.jpg"
+        }
+      ],
+      "summary": "Tucson, Arizona is home to the nation's largest cacti.",
+      "summarySource": "https://www.nps.gov/sagu/index.htm"
+    },
+    {
+      "id": "sequoia",
+      "name": "Sequoia National Park",
+      "state": "CA",
+      "latitude": 36.4864,
+      "longitude": -118.5658,
+      "visited": true,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/sequoia.jpg",
+          "alt": "Sequoia National Park landscape",
+          "kind": "reference",
+          "credit": "Marty Aligata",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:General_Sherman_Tree_in_Sequoia_National_Park_-_June_2022.jpg"
+        }
+      ],
+      "summary": "Huge mountains, rugged foothills, deep canyons, vast caverns, and the world’s largest trees exemplify the diversity of landscapes, life, and beauty here.",
+      "summarySource": "https://www.nps.gov/seki/index.htm"
+    },
+    {
+      "id": "shen",
+      "name": "Shenandoah National Park",
+      "state": "VA",
+      "latitude": 38.49236644,
+      "longitude": -78.46907715,
+      "visited": true,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/shen.jpg",
+          "alt": "Shenandoah National Park landscape",
+          "kind": "reference",
+          "credit": "Shenandoah  National Park from Virginia",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Skyline_Drive_in_the_Fall_(21852619608).jpg"
+        }
+      ],
+      "summary": "Just 75 miles from the bustle of Washington, DC, Shenandoah National Park is a land bursting with cascading waterfalls, spectacular vistas, fields of wildflowers, and quiet wooded hollows.",
+      "summarySource": "https://www.nps.gov/shen/index.htm"
+    },
+    {
+      "id": "thro",
+      "name": "Theodore Roosevelt National Park",
+      "state": "ND",
+      "latitude": 47.17777274,
+      "longitude": -103.4300083,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/thro.jpg",
+          "alt": "Theodore Roosevelt National Park landscape",
+          "kind": "reference",
+          "credit": "NPS/Mark Hoffman",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:View_of_Theodore_Roosevelt_National_Park.jpg"
+        }
+      ],
+      "summary": "A North Dakota park of colorful badlands, prairie, bison, and landscapes connected to Theodore Roosevelt.",
+      "summarySource": "https://www.nps.gov/thro/index.htm"
+    },
+    {
+      "id": "viis",
+      "name": "Virgin Islands National Park",
+      "state": "VI",
+      "latitude": 18.34279656,
+      "longitude": -64.74194451,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/viis.jpg",
+          "alt": "Virgin Islands National Park landscape",
+          "kind": "reference",
+          "credit": "Fred Hsu (Wikipedia:User:Fred Hsu on en.wikipedia)",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:St_John_Trunk_Bay_3.jpg"
+        }
+      ],
+      "summary": "A Caribbean park on St. John known for tropical forests, beaches, coral reefs, and cultural history.",
+      "summarySource": "https://www.nps.gov/viis/index.htm"
+    },
+    {
+      "id": "voya",
+      "name": "Voyageurs National Park",
+      "state": "MN",
+      "latitude": 48.48370609,
+      "longitude": -92.8382913,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/voya.jpg",
+          "alt": "Voyageurs National Park landscape",
+          "kind": "reference",
+          "credit": "See image source",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Voyageurs_National_Park.jpg"
+        }
+      ],
+      "summary": "Voyageurs National Park spans 218,000 acres of lakes, forests, and streams in northern Minnesota.",
+      "summarySource": "https://www.nps.gov/voya/index.htm"
+    },
+    {
+      "id": "whsa",
+      "name": "White Sands National Park",
+      "state": "NM",
+      "latitude": 32.77907858,
+      "longitude": -106.3333461,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/whsa.jpg",
+          "alt": "White Sands National Park landscape",
+          "kind": "reference",
+          "credit": "uncredited National Park Service employee",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:White_Sands_National_Park_visitor_center_and_native_plant_garden,_New_Mexico,_United_States.jpg"
+        }
+      ],
+      "summary": "Rising from the heart of the Tularosa Basin is one of the world's great natural wonders - the glistening white sands of New Mexico.",
+      "summarySource": "https://www.nps.gov/whsa/index.htm"
+    },
+    {
+      "id": "wica",
+      "name": "Wind Cave National Park",
+      "state": "SD",
+      "latitude": 43.58012365,
+      "longitude": -103.4394709,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/wica.jpg",
+          "alt": "Wind Cave National Park landscape",
+          "kind": "reference",
+          "credit": "National Park Service of the United States of America",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Skyway_Lake,_stalactites,_Wind_Cave.jpg"
+        }
+      ],
+      "summary": "A South Dakota park protecting a vast cave system beneath prairie and forest.",
+      "summarySource": "https://www.nps.gov/wica/index.htm"
+    },
+    {
+      "id": "wrst",
+      "name": "Wrangell - St Elias National Park & Preserve",
+      "state": "AK",
+      "latitude": 61.4182147,
+      "longitude": -142.6028439,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/wrst.jpg",
+          "alt": "Wrangell - St Elias National Park & Preserve landscape",
+          "kind": "reference",
+          "credit": "Mr. David Sinson, NOAA, Office of Coast Survey",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Mt_Saint_Elias,_South_Central_Alaska.jpg"
+        }
+      ],
+      "summary": "An immense Alaskan wilderness of high mountains, glaciers, and historic mining landscapes.",
+      "summarySource": "https://www.nps.gov/wrst/index.htm"
+    },
+    {
+      "id": "yell",
+      "name": "Yellowstone National Park",
+      "state": "ID|MT|WY",
+      "latitude": 44.59824417,
+      "longitude": -110.5471695,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/yell.jpg",
+          "alt": "Yellowstone National Park landscape",
+          "kind": "reference",
+          "credit": "Rhododendrites",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_of_the_Yellowstone_Lower_Falls_(95819p).jpg"
+        }
+      ],
+      "summary": "On March 1, 1872, Yellowstone became the first national park for all to enjoy the unique hydrothermal wonders.",
+      "summarySource": "https://www.nps.gov/yell/index.htm"
+    },
+    {
+      "id": "yose",
+      "name": "Yosemite National Park",
+      "state": "CA",
+      "latitude": 37.84883288,
+      "longitude": -119.5571873,
+      "visited": true,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/yose.jpg",
+          "alt": "Yosemite National Park landscape",
+          "kind": "reference",
+          "credit": "Thomas Wolf, www.foto-tw.de",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Half_Dome_with_Eastern_Yosemite_Valley_(50MP).jpg"
+        }
+      ],
+      "summary": "A Sierra Nevada park known for granite cliffs, waterfalls, giant sequoias, and glacial valleys.",
+      "summarySource": "https://www.nps.gov/yose/index.htm"
+    },
+    {
+      "id": "zion",
+      "name": "Zion National Park",
+      "state": "UT",
+      "latitude": 37.29839254,
+      "longitude": -113.0265138,
+      "visited": null,
+      "visitDate": "",
+      "description": "",
+      "photos": [
+        {
+          "src": "assets/parks/zion.jpg",
+          "alt": "Zion National Park landscape",
+          "kind": "reference",
+          "credit": "Diliff",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Zion_angels_landing_view.jpg"
+        }
+      ],
+      "summary": "A Utah canyon landscape of towering sandstone cliffs, the Virgin River, and narrow gorges.",
+      "summarySource": "https://www.nps.gov/zion/index.htm"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Nancy Wu's personal atlas of America's national parks." />
+  <title>America's National Parks — Nancy Wu</title>
+  <link rel="icon" href="/assets/favicon-watercolor.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="profile.css" />
+  <link rel="stylesheet" href="parks.css" />
+</head>
+<body class="atlas-page">
+  <header class="site-header">
+    <a class="site-brand" href="index.html#home">Nancy Wu</a>
+    <nav aria-label="Main navigation"><a href="index.html#work">Works</a><a href="index.html#projects">Projects</a><a href="index.html#shelf">Bookshelf</a><a href="index.html#hobby">Hobby</a></nav>
+    <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch color theme"><span class="theme-toggle-icon" aria-hidden="true"></span></button>
+  </header>
+  <main class="atlas-wrap">
+    <a class="atlas-back" href="index.html#hobby">← Back to Hobby</a>
+    <header class="atlas-heading"><h1>America’s National Parks</h1></header>
+    <section class="atlas-layout" aria-label="National parks atlas">
+      <div class="atlas-map-area">
+        <div class="atlas-toolbar"><div class="atlas-zoom" role="group" aria-label="Map zoom"><button type="button" id="zoom-in" aria-label="Zoom in">+</button><button type="button" id="zoom-out" aria-label="Zoom out">−</button><button type="button" id="zoom-reset">Reset</button></div></div>
+        <div class="map-frame"><svg id="park-map" viewBox="-65 0 1040 615" role="group" aria-label="Map of national parks. Use Tab to move between parks, and Enter to view details."></svg><div id="park-tooltip" class="park-tooltip" role="tooltip" hidden></div></div>
+        <div class="atlas-legend"><span><i class="legend-dot visited"></i>Visited</span><span><i class="legend-dot"></i>All parks</span><span class="atlas-hint">Scroll to zoom · drag to explore</span></div>
+        <p class="atlas-map-note">Alaska and Hawaii shown as insets. American Samoa and the U.S. Virgin Islands are shown separately.</p>
+        <p class="atlas-error" id="atlas-error" role="status" hidden>Unable to load the map. Please refresh the page.</p>
+      </div>
+      <aside id="park-panel" class="park-panel" aria-live="polite"><p class="panel-eyebrow">THE ATLAS</p><h2>Every place has a story.</h2><p>Select a park to explore its place in the atlas.</p><p class="panel-note">Explore reference photos; personal visits and photographs will appear here when added.</p></aside>
+    </section>
+  </main>
+  <dialog id="photo-dialog" class="photo-dialog" aria-label="Full-screen photograph"><button type="button" id="photo-close" aria-label="Close photograph">×</button><img alt="" /></dialog>
+  <script src="assets/d3.min.js"></script><script src="assets/topojson-client.min.js"></script><script src="script.js"></script><script src="parks.js"></script>
+</body></html>
