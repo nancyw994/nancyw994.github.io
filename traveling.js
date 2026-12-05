@@ -48,6 +48,7 @@
     }
     if(result[0].status==='fulfilled' && result[0].value.extract){ const info=result[0].value; const description=document.createElement('p'); description.className='country-description'; const words=info.extract.split(/(?<=[.!?])\s+/)[0].split(/\s+/); description.textContent=words.slice(0,24).join(' ')+(words.length>24?'…':''); panel.append(description); const attribution=document.createElement('p');attribution.className='country-credit';attribution.append('Description: ',safeLink('Wikipedia',info.content_urls?.desktop?.page || `https://en.wikipedia.org/wiki/${encodeURIComponent(title)}`),' · ',safeLink('CC BY-SA', 'https://creativecommons.org/licenses/by-sa/4.0/'));panel.append(attribution); }
     else { const message=document.createElement('p');message.className='country-description';message.textContent='Country details are temporarily unavailable.';panel.append(message); }
+    if (curated?.comment) { const note=document.createElement('p');note.className='country-personal-note';note.textContent=curated.comment;panel.append(note); }
   }
   const drag = d3.drag().on('start', () => { dragging = true; setName(''); }).on('drag', event => {
     const rotation = projection.rotate(); projection.rotate([rotation[0] + event.dx * .35, Math.max(-90, Math.min(90, rotation[1] - event.dy * .35)), rotation[2]]); redraw();

@@ -2,3 +2,16 @@
 .globe-land{stroke:#afb9af;stroke-width:.55;vector-effect:non-scaling-stroke}body.dark .globe-land{stroke:#8b9a8d}body.dark .globe-land:hover,body.dark .globe-land.is-hovered{stroke:#c0cec0}
 .travel-layout.has-selection{display:grid;grid-template-columns:minmax(0,700px) minmax(240px,320px);gap:45px;align-items:center;justify-content:center}.travel-layout.has-selection .globe-stage{width:100%}.country-panel{border:1px solid #e2e5dd;padding:24px;background:#f8f6f0;min-width:0}.country-panel h2{font:500 27px/1.2 'Playfair Display',serif;margin:0 0 10px;color:#34443a}.country-panel p{color:#738177;font-size:13px;line-height:1.6}.country-panel .country-capital{font-size:12px;letter-spacing:.04em;margin:0 0 16px}.country-photo{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}.country-panel .country-credit{font-size:10px;line-height:1.5;margin:8px 0 14px;overflow-wrap:anywhere}.country-credit a{color:inherit;text-underline-offset:2px}.country-description{margin:16px 0 0}.country-select-label{display:block;color:#738177;font-size:12px;margin-top:18px}.travel-wrap select{font:13px 'DM Sans',sans-serif;color:#526b5a;background:transparent;border:0;border-bottom:1px solid #c4ccc0;border-radius:0;padding:8px 4px;max-width:100%}.globe-labels{pointer-events:none}.capital-label circle{fill:#536d5a}.capital-label text{font-family:'DM Sans',sans-serif;text-anchor:middle;fill:#334a39;paint-order:stroke;stroke:#f8f6f0;stroke-width:1.6px;stroke-linejoin:round}.globe-country-label{font-size:6px;font-weight:600}.globe-capital-label{font-size:5px}body.dark .country-panel{background:#202622;border-color:#48564b}body.dark .country-panel h2{color:#e3e9e1}body.dark .country-panel p,body.dark .country-select-label{color:#b4c2b6}body.dark .travel-wrap select{color:#d6e3d7;background:#202622}body.dark .capital-label circle{fill:#e5e9dc}body.dark .capital-label text{fill:#e5e9dc;stroke:#202622}@media(max-width:800px){.travel-layout.has-selection{grid-template-columns:1fr;gap:12px}.country-panel{padding:20px}.country-photo{max-height:330px;object-fit:cover}}
 .country-photo{aspect-ratio:auto;max-height:350px;object-fit:contain}
+/* A roomier editorial panel for country stories. */
+.travel-wrap{width:min(1440px,calc(100% - 72px))}
+.travel-layout.has-selection{grid-template-columns:minmax(0,700px) minmax(360px,520px);gap:clamp(32px,4vw,64px);align-items:start}
+.country-panel{padding:clamp(28px,3vw,42px);border-color:#dce2d9}
+.country-panel h2{font-size:clamp(32px,3vw,42px)}
+.country-panel .country-capital{font-size:13px;margin-bottom:22px}
+.country-photo{width:100%;aspect-ratio:4/3;max-height:none;object-fit:cover;object-position:center}
+.country-panel .country-credit{font-size:10px;margin:10px 0 20px}
+.country-panel .country-description,.country-panel .country-personal-note{font-size:14px;line-height:1.75}
+.country-panel .country-personal-note{margin:21px 0 0;padding-top:20px;border-top:1px solid #dce2d9;color:#526c5a}
+body.dark .country-panel .country-personal-note{border-color:#48564b;color:#c2d0c4}
+@media(max-width:900px){.travel-layout.has-selection{grid-template-columns:1fr;gap:26px}.country-panel{width:min(100%,620px);margin:0 auto}.country-photo{max-height:none}}
+@media(max-width:650px){.travel-wrap{width:calc(100% - 36px)}.country-panel{padding:24px}.country-photo{aspect-ratio:4/3}}
