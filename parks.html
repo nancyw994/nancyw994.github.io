@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Nancy Wu's personal atlas of America's national parks." />
-  <title>America's National Parks — Nancy Wu</title>
+  <meta name="description" content="Nancy Wu's personal collection of mountains and outdoor destinations." />
+  <title>Mountains &amp; Beyond — Nancy Wu</title>
   <link rel="icon" href="/assets/favicon-watercolor.png" type="image/png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -12,6 +12,7 @@
   <link rel="stylesheet" href="styles.css" />
   <link rel="stylesheet" href="profile.css" />
   <link rel="stylesheet" href="parks.css" />
+  <link rel="stylesheet" href="outdoor.css" />
 </head>
 <body class="atlas-page">
   <header class="site-header">
@@ -21,7 +22,7 @@
   </header>
   <main class="atlas-wrap">
     <a class="atlas-back" href="index.html#hobby">← Back to Hobby</a>
-    <header class="atlas-heading"><h1>America’s National Parks</h1></header>
+    <section class="outdoor-section" id="national-parks" aria-labelledby="national-parks-title"><div class="outdoor-section-heading"><div><h2 id="national-parks-title">America’s National Parks</h2></div></div>
     <section class="atlas-layout" aria-label="National parks atlas">
       <div class="atlas-map-area">
         <div class="atlas-toolbar"><div class="atlas-zoom" role="group" aria-label="Map zoom"><button type="button" id="zoom-in" aria-label="Zoom in">+</button><button type="button" id="zoom-out" aria-label="Zoom out">−</button><button type="button" id="zoom-reset">Reset</button></div></div>
@@ -32,7 +33,15 @@
       </div>
       <aside id="park-panel" class="park-panel" aria-live="polite"><p class="panel-eyebrow">THE ATLAS</p><h2>Every place has a story.</h2><p>Select a park to explore its place in the atlas.</p><p class="panel-note">Explore reference photos; personal visits and photographs will appear here when added.</p></aside>
     </section>
+    </section>
+    <section class="outdoor-section" id="mountain-collection" aria-labelledby="mountain-title">
+      <div class="outdoor-section-heading"><div><h2 id="mountain-title">Mountain Collection</h2></div></div>
+      <div class="outdoor-gallery" id="mountain-gallery"></div>
+      <p id="outdoor-error" class="outdoor-note" role="status" hidden>Unable to load the collection. Please refresh the page.</p>
+    </section>
   </main>
+  <dialog class="outdoor-dialog" id="outdoor-dialog" aria-labelledby="outdoor-dialog-title"><button type="button" class="outdoor-dialog-close" aria-label="Close destination details">×</button><div id="outdoor-details"></div></dialog>
   <dialog id="photo-dialog" class="photo-dialog" aria-label="Full-screen photograph"><button type="button" id="photo-close" aria-label="Close photograph">×</button><img alt="" /></dialog>
-  <script src="assets/d3.min.js"></script><script src="assets/topojson-client.min.js"></script><script src="script.js"></script><script src="parks.js"></script>
+  <dialog id="outdoor-photo-dialog" class="photo-dialog outdoor-photo-dialog" aria-label="Full-screen destination photograph"><button type="button" id="outdoor-photo-close" aria-label="Close photograph">×</button><img alt="" /><div class="outdoor-full-controls" hidden><button type="button" id="outdoor-photo-prev" aria-label="Previous photograph">←</button><span id="outdoor-photo-count"></span><button type="button" id="outdoor-photo-next" aria-label="Next photograph">→</button></div></dialog>
+  <script src="assets/d3.min.js"></script><script src="assets/topojson-client.min.js"></script><script src="script.js"></script><script src="parks.js"></script><script src="outdoor.js"></script>
 </body></html>
