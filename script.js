@@ -77,3 +77,15 @@ if (omniAuthorsToggle) {
     omniAuthorsToggle.textContent = expanded ? 'Show more' : 'Show less';
   });
 }
+
+const omniVideoButton = document.querySelector('.research-video-link');
+const omniVideoDialog = document.querySelector('#omni-video-dialog');
+if (omniVideoButton && omniVideoDialog) {
+  const player = omniVideoDialog.querySelector('video');
+  omniVideoButton.addEventListener('click', () => {
+    omniVideoDialog.showModal();
+    player.play().catch(() => {});
+  });
+  omniVideoDialog.querySelector('.omni-video-close').addEventListener('click', () => omniVideoDialog.close());
+  omniVideoDialog.addEventListener('close', () => { player.pause(); omniVideoButton.focus(); });
+}
