@@ -63,3 +63,17 @@ yearLinks.forEach((link) => {
     if (!closing) document.querySelector(`[data-year-list="${year}"]`).scrollIntoView({ behavior: 'smooth', block: 'nearest' });
   });
 });
+
+const omniAuthorsToggle = document.querySelector('.research-authors-toggle');
+if (omniAuthorsToggle) {
+  const details = document.querySelector('#omni-author-details');
+  const ellipsis = document.querySelector('#omni-author-ellipsis');
+  omniAuthorsToggle.hidden = false;
+  omniAuthorsToggle.addEventListener('click', () => {
+    const expanded = omniAuthorsToggle.getAttribute('aria-expanded') === 'true';
+    details.hidden = expanded;
+    ellipsis.hidden = !expanded;
+    omniAuthorsToggle.setAttribute('aria-expanded', String(!expanded));
+    omniAuthorsToggle.textContent = expanded ? 'Show more' : 'Show less';
+  });
+}
