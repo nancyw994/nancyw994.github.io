@@ -69,6 +69,8 @@
   Promise.all([d3.json('assets/world-countries-110m.json'),d3.json('assets/visited-countries.json'),d3.json('assets/world-capitals.json'),d3.json('assets/country-landmarks.json')]).then(([world,config,capitalData,landmarkData]) => {
     landmarks = landmarkData; visited = new Set(config.visited.map(String)); excluded = new Set(config.unvisitedRegions || []); capitals = new Map(capitalData.map(c=>[String(c.id),c]));
     const original = topojson.feature(world,world.objects.countries).features.map(feature => feature.id == null ? { ...feature, id: `region:${feature.properties.name}` } : feature); features = original;
+    const visitedCount = original.filter(isVisited).length;
+    document.querySelector('#travel-stats').textContent = `${visitedCount} of ${original.length} countries and regions on this globe visited`;
     const parts = original.flatMap(feature => {
       if (String(feature.id) !== '840' || feature.geometry.type !== 'MultiPolygon') return [feature];
       const alaska = [], other = []; feature.geometry.coordinates.forEach(polygon => (polygon[0].every(point => point[1] > 50) ? alaska : other).push(polygon));

@@ -15,3 +15,4 @@
 body.dark .country-panel .country-personal-note{border-color:#48564b;color:#c2d0c4}
 @media(max-width:900px){.travel-layout.has-selection{grid-template-columns:1fr;gap:26px}.country-panel{width:min(100%,620px);margin:0 auto}.country-photo{max-height:none}}
 @media(max-width:650px){.travel-wrap{width:calc(100% - 36px)}.country-panel{padding:24px}.country-photo{aspect-ratio:4/3}}
+.travel-stats{margin:0;color:#7a8b7f;font-size:13px;letter-spacing:.02em;line-height:1.5}body.dark .travel-stats{color:#b4c2b6}
