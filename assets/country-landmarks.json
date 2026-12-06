@@ -1,10 +1,10 @@
 {
   "826": {
-    "src": "assets/countries/826.jpg",
-    "title": "Big Ben, London",
-    "credit": "Christian David",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Elizabeth_Tower_and_the_north_front_of_the_Palace_of_Westminster,_London.jpg",
+    "src": "assets/countries/uk-isle-of-skye.jpg",
+    "title": "Old Man of Storr, Isle of Skye",
+    "credit": "Diliff",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Old_Man_of_Storr,_Isle_of_Skye,_Scotland_-_Diliff.jpg",
     "comment": "I love how a place like London can feel grand and intimate at the same time. There are famous buildings around one corner and a quiet park or neighborhood café around the next. I’m drawn to the mix of history, green spaces, and the small details that make wandering feel rewarding.",
     "description": "The United Kingdom is an island nation in northwestern Europe. Its capital, London, is known for its historic landmarks and diverse neighborhoods."
   },
@@ -36,11 +36,11 @@
     "description": "Italy is a southern European country extending into the Mediterranean Sea. Its capital, Rome, is known for its ancient history and architecture."
   },
   "276": {
-    "src": "assets/countries/276.jpg",
-    "title": "Brandenburg Gate, Berlin",
-    "credit": "Thomas Wolf, www.foto-tw.de",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_abends.jpg",
+    "src": "assets/countries/germany-neuschwanstein-autumn.jpg",
+    "title": "Neuschwanstein Castle, Bavaria",
+    "credit": "Otto Domes",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Schloss_Neuschwanstein_Herbst.jpg",
     "comment": "I’m drawn to the balance of old and new, from historic landmarks to neighborhoods that feel lively and contemporary. The parks and green spaces add a welcome change of pace. It is the sort of place where I would enjoy exploring without a rigid plan and seeing what each street reveals.",
     "description": "Germany is a country in central Europe with landscapes ranging from northern coasts to southern mountains. Its capital is Berlin."
   },
@@ -63,20 +63,20 @@
     "description": "Japan is an island country in East Asia, stretching along the Pacific Ocean. Its capital, Tokyo, is one of the world’s largest cities."
   },
   "764": {
-    "src": "assets/countries/764.jpg",
-    "title": "Wat Arun, Bangkok",
-    "credit": "Mastertongapollo",
+    "src": "assets/countries/thailand-phi-phi-islands.jpg",
+    "title": "Ko Phi Phi Don at sunset",
+    "credit": "Christophe95",
     "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B8%B8%E0%B8%932.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_Ko_Phi_Phi_Don_at_sunset.jpg",
     "comment": "The colors, food, and energy are what make Thailand stand out to me. I’m drawn to the contrast between lively streets, intricate architecture, and quieter natural places. There is so much to take in, but also plenty of room to slow down, enjoy a meal, and watch everyday life unfold. The variety is part of its charm.",
     "description": "Thailand is a country in Southeast Asia known for its temples, forests, and tropical coastline. Its capital is Bangkok."
   },
   "410": {
-    "src": "assets/countries/410.jpg",
-    "title": "Gyeongbokgung Palace, Seoul",
-    "credit": "서울관광 아카이브",
-    "license": "KOGL Type 1",
-    "source": "https://commons.wikimedia.org/wiki/File:%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg",
+    "src": "assets/countries/south-korea-jeju-coast.jpg",
+    "title": "Jeju Island coast",
+    "credit": "Asaf Zebulon",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jeju_-_Seongsan_Ilchulbong.jpg",
     "comment": "I love the combination of busy city life, traditional architecture, and mountains close by. The energy of Seoul and the possibility of escaping into nature make a particularly appealing mix. It is the kind of place where food, neighborhoods, and landscapes all feel worth exploring at their own pace.",
     "description": "South Korea occupies the southern part of the Korean Peninsula in East Asia. Its capital, Seoul, sits near mountains and the Han River."
   },
@@ -117,20 +117,20 @@
     "description": "Taiwan is an island with mountainous landscapes and cities in East Asia. Its capital is Taipei."
   },
   "056": {
-    "src": "assets/countries/056.jpg",
-    "title": "Grand-Place, Brussels",
-    "credit": "Celuici",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Grand-Place,_Brussels_-_panorama,_June_2018.jpg",
+    "src": "assets/countries/belgium-bruges-canal.jpg",
+    "title": "Bruges canals",
+    "credit": "Markdhammond",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bruges_Canal_Panorama.jpg",
     "comment": "I’m drawn to the old squares, the smaller streets around them, and the feeling that there is always something interesting just around the corner. The architecture invites a slower pace, while cafés and everyday life keep the setting warm and lively. It feels like a lovely place to wander. There is always more to notice.",
     "description": "Belgium is a country in western Europe known for its historic cities and multilingual communities. Its capital is Brussels."
   },
   "040": {
-    "src": "assets/countries/040.jpg",
-    "title": "Schönbrunn Palace, Vienna",
-    "credit": "C.Stadler/Bwag",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Wien_-_Schloss_Sch%C3%B6nbrunn.JPG",
+    "src": "assets/countries/austria-hallstatt-lake.jpg",
+    "title": "Hallstatt and its mountain lake",
+    "credit": "Gopavasanth",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hallstatt_village_and_mountain_reflections_on_Lake_Hallstatt,_Austria.jpg",
     "comment": "Vienna’s architecture, cafés, and green spaces give it an elegant but unhurried feeling. I like places that make room for both a long walk and a quiet pause, and the city seems especially suited to that rhythm. Its blend of cultural history and everyday comfort is what draws me in. I love that relaxed atmosphere.",
     "description": "Austria is a landlocked country in central Europe, with landscapes shaped by the Alps. Its capital is Vienna."
   },
