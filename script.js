@@ -66,15 +66,15 @@ yearLinks.forEach((link) => {
 
 const omniAuthorsToggle = document.querySelector('.research-authors-toggle');
 if (omniAuthorsToggle) {
-  const details = document.querySelector('#omni-author-details');
-  const ellipsis = document.querySelector('#omni-author-ellipsis');
+  const row = omniAuthorsToggle.closest('.research-author-row');
+  row.classList.add('is-collapsed');
+  omniAuthorsToggle.setAttribute('aria-expanded', 'false');
+  omniAuthorsToggle.textContent = 'Show more';
   omniAuthorsToggle.hidden = false;
   omniAuthorsToggle.addEventListener('click', () => {
-    const expanded = omniAuthorsToggle.getAttribute('aria-expanded') === 'true';
-    details.hidden = expanded;
-    ellipsis.hidden = !expanded;
-    omniAuthorsToggle.setAttribute('aria-expanded', String(!expanded));
-    omniAuthorsToggle.textContent = expanded ? 'Show more' : 'Show less';
+    const collapsed = row.classList.toggle('is-collapsed');
+    omniAuthorsToggle.setAttribute('aria-expanded', String(!collapsed));
+    omniAuthorsToggle.textContent = collapsed ? 'Show more' : 'Show less';
   });
 }
 
